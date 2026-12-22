@@ -108,7 +108,7 @@ def windows(y,x,d):
             equal_vector=tail(obs@np.linalg.solve(np.cov(diff.T),obs),2))
     return dict(rows=out,phase_cov=np.cov(centered),pairs=pairs)
 
-def joint(d,f,model,fix=None):
+def joint(d,f,model,fix=None,weight=.5):
     # Two independently varying sideband log harmonics. The interpolated
     # background in the window uses their midpoint in log response.
     D=design(x,d)
@@ -124,7 +124,8 @@ def joint(d,f,model,fix=None):
         if bg:
             side=b[3*p:3*p+4].reshape(2,2)@H.T
             eta[1:]+=side
-            back=side.mean(0)
+            weights=np.array([weight,1-weight])[:,None]
+            back=weights.ravel()@side
         else:
             back=np.zeros(len(x))
         s=H@(b[-2:] if fix is None else fix) if sig else np.zeros(len(x))
@@ -137,7 +138,7 @@ def joint(d,f,model,fix=None):
         frac=f*np.exp(s-mix)
         grad=[(r@D).ravel()]
         if bg:
-            grad.append(((r[1:]+.5*r[0]*(1-frac))@H).ravel())
+            grad.append(((r[1:]+weights*r[0]*(1-frac))@H).ravel())
         if sig and fix is None:
             grad.append((r[0]*frac)@H)
         if shared:
@@ -200,3 +201,4 @@ def diagnostics():
 
 if __name__=='__main__':
     diagnostics()
+
