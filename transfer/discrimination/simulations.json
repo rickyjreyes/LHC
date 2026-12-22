@@ -1,0 +1,602 @@
+{
+  "null": {
+    "4": {
+      "target": [
+        -3.510460904761304e-17,
+        5.039966649516934e-17
+      ],
+      "rejection": 0.0545,
+      "control_rejection": 0.049,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.00015862685035617464,
+        -0.0004700604548445852
+      ],
+      "amplitude_bias": 0.019942009193979,
+      "phase_bias": null,
+      "coverage": 0.9455
+    },
+    "6": {
+      "target": [
+        -2.6926639408151228e-17,
+        4.0218532093677034e-17
+      ],
+      "rejection": 0.05,
+      "control_rejection": 0.0565,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        4.3814715769479587e-05,
+        -0.0006629874022536244
+      ],
+      "amplitude_bias": 0.02617479787236623,
+      "phase_bias": null,
+      "coverage": 0.95
+    },
+    "8": {
+      "target": [
+        -7.167496088916115e-17,
+        -5.4541407302466506e-17
+      ],
+      "rejection": 0.0515,
+      "control_rejection": 0.0505,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.0016520835038490922,
+        0.0009804969375085749
+      ],
+      "amplitude_bias": 0.06140157954804913,
+      "phase_bias": null,
+      "coverage": 0.9485
+    }
+  },
+  "signal": {
+    "4": {
+      "target": [
+        0.1003963766753169,
+        0.0002912976996908123
+      ],
+      "rejection": 1.0,
+      "control_rejection": 0.0525,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.10026487016860666,
+        0.0004804556073070901
+      ],
+      "amplitude_bias": 0.0010840446253447822,
+      "phase_bias": -0.0016815507833290368,
+      "coverage": 0.9535
+    },
+    "6": {
+      "target": [
+        0.10048517986498903,
+        0.00023386725779271625
+      ],
+      "rejection": 0.9985,
+      "control_rejection": 0.0575,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.10074315830372096,
+        8.157621386094343e-05
+      ],
+      "amplitude_bias": 0.002691480851611,
+      "phase_bias": -0.009494587825964964,
+      "coverage": 0.9485
+    },
+    "8": {
+      "target": [
+        0.10038863735804604,
+        0.0037854173894405294
+      ],
+      "rejection": 0.7185,
+      "control_rejection": 0.0485,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.1011557246109872,
+        0.003993384692000626
+      ],
+      "amplitude_bias": 0.015867156587341558,
+      "phase_bias": -0.014385272319523456,
+      "coverage": 0.9525
+    }
+  },
+  "background": {
+    "4": {
+      "target": [
+        -0.09970583473378877,
+        0.0002954435539150803
+      ],
+      "rejection": 0.9995,
+      "control_rejection": 0.049,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.09910635115083133,
+        -0.00020966688186562754
+      ],
+      "amplitude_bias": 0.0006263872972459006,
+      "phase_bias": -0.0037854450386095636,
+      "coverage": 0.955
+    },
+    "6": {
+      "target": [
+        -0.09962848478640168,
+        0.00025705429792887124
+      ],
+      "rejection": 0.9975,
+      "control_rejection": 0.053,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.09904871417033147,
+        -1.4778235747482548e-05
+      ],
+      "amplitude_bias": 0.0020141473128551246,
+      "phase_bias": -0.013666349158273756,
+      "coverage": 0.9495
+    },
+    "8": {
+      "target": [
+        -0.09977143376090321,
+        0.003884435669489893
+      ],
+      "rejection": 0.6935,
+      "control_rejection": 0.051,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.09936087861968754,
+        0.005117562214123629
+      ],
+      "amplitude_bias": 0.015777503419154487,
+      "phase_bias": -0.010670459312784581,
+      "coverage": 0.947
+    }
+  },
+  "equal": {
+    "4": {
+      "target": [
+        -3.510460904761304e-17,
+        5.039966649516934e-17
+      ],
+      "rejection": 0.0455,
+      "control_rejection": 0.047,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.0006768101801984446,
+        -0.00010916886483898033
+      ],
+      "amplitude_bias": 0.019679384110393074,
+      "phase_bias": null,
+      "coverage": 0.9545
+    },
+    "6": {
+      "target": [
+        -2.6926639408151228e-17,
+        4.0218532093677034e-17
+      ],
+      "rejection": 0.041,
+      "control_rejection": 0.051,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.0007965596542892058,
+        -0.00019009374933275889
+      ],
+      "amplitude_bias": 0.025423711443608325,
+      "phase_bias": null,
+      "coverage": 0.959
+    },
+    "8": {
+      "target": [
+        -7.167496088916115e-17,
+        -5.4541407302466506e-17
+      ],
+      "rejection": 0.0505,
+      "control_rejection": 0.052,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.0011390695559437972,
+        0.0013603828690685869
+      ],
+      "amplitude_bias": 0.05970226983260694,
+      "phase_bias": null,
+      "coverage": 0.9505
+    }
+  },
+  "rotated": {
+    "4": {
+      "target": [
+        0.1012155659274696,
+        0.1002238512911241
+      ],
+      "rejection": 1.0,
+      "control_rejection": 0.048,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.10117972460256323,
+        0.10077246512677748
+      ],
+      "amplitude_bias": 0.001209892106495386,
+      "phase_bias": -0.003125326372867609,
+      "coverage": 0.943
+    },
+    "6": {
+      "target": [
+        0.10020034840117416,
+        0.10256210512503022
+      ],
+      "rejection": 1.0,
+      "control_rejection": 0.0515,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.10039384819812885,
+        0.10301059159091959
+      ],
+      "amplitude_bias": 0.0024358689677387857,
+      "phase_bias": 0.0021664105700823,
+      "coverage": 0.9435
+    },
+    "8": {
+      "target": [
+        0.09807807129582027,
+        0.10263562713289791
+      ],
+      "rejection": 0.879,
+      "control_rejection": 0.0495,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.09784599946042027,
+        0.10428805858913939
+      ],
+      "amplitude_bias": 0.01058660091854638,
+      "phase_bias": 0.03056518218014119,
+      "coverage": 0.9425
+    }
+  },
+  "detector": {
+    "4": {
+      "target": [
+        -3.510460904761304e-17,
+        5.039966649516934e-17
+      ],
+      "rejection": 0.05,
+      "control_rejection": 0.0495,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -5.043351430769125e-05,
+        -8.666454207035719e-07
+      ],
+      "amplitude_bias": 0.02007384717180427,
+      "phase_bias": null,
+      "coverage": 0.95
+    },
+    "6": {
+      "target": [
+        -2.6926639408151228e-17,
+        4.0218532093677034e-17
+      ],
+      "rejection": 0.057,
+      "control_rejection": 0.048,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.0004609208444447652,
+        -0.0004853078796446899
+      ],
+      "amplitude_bias": 0.02612624083233171,
+      "phase_bias": null,
+      "coverage": 0.943
+    },
+    "8": {
+      "target": [
+        -7.167496088916115e-17,
+        -5.4541407302466506e-17
+      ],
+      "rejection": 0.0505,
+      "control_rejection": 0.0535,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.0005548897188384644,
+        0.0011682693174790678
+      ],
+      "amplitude_bias": 0.06109813434381241,
+      "phase_bias": null,
+      "coverage": 0.9495
+    }
+  },
+  "control_only": {
+    "4": {
+      "target": [
+        0.10855349965989715,
+        -0.0010550898977550276
+      ],
+      "rejection": 1.0,
+      "control_rejection": 1.0,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.10783115087471443,
+        -0.0009450340461015823
+      ],
+      "amplitude_bias": 0.000432468414285736,
+      "phase_bias": -0.0006599961317888813,
+      "coverage": 0.943
+    },
+    "6": {
+      "target": [
+        0.10823541671365425,
+        -0.0008492242345395127
+      ],
+      "rejection": 1.0,
+      "control_rejection": 1.0,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.10773901157442514,
+        -0.0007343872155165325
+      ],
+      "amplitude_bias": 0.0017260525545776534,
+      "phase_bias": -0.010393958725466439,
+      "coverage": 0.95
+    },
+    "8": {
+      "target": [
+        0.1085833538269681,
+        -0.013575914109909918
+      ],
+      "rejection": 0.7725,
+      "control_rejection": 1.0,
+      "strong_control_weak_contrast": 0.0205,
+      "mean_beta": [
+        0.10746780906969328,
+        -0.014661495574623517
+      ],
+      "amplitude_bias": 0.013572381756922353,
+      "phase_bias": -0.014697319623009412,
+      "coverage": 0.9495
+    }
+  },
+  "signal_and_control": {
+    "4": {
+      "target": [
+        0.20781779634022862,
+        -0.0013920762520012939
+      ],
+      "rejection": 1.0,
+      "control_rejection": 1.0,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.2078393752257944,
+        -0.0017170965416416566
+      ],
+      "amplitude_bias": 0.0005931014933035494,
+      "phase_bias": 0.0015078542305138386,
+      "coverage": 0.958
+    },
+    "6": {
+      "target": [
+        0.20736622638677635,
+        -0.0010700360174696914
+      ],
+      "rejection": 1.0,
+      "control_rejection": 1.0,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.20766579852292238,
+        -0.0018208985622421
+      ],
+      "amplitude_bias": 0.0015045371388427986,
+      "phase_bias": 0.000531491113951189,
+      "coverage": 0.9555
+    },
+    "8": {
+      "target": [
+        0.2077159340312318,
+        -0.017860759328193993
+      ],
+      "rejection": 1.0,
+      "control_rejection": 1.0,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.2085040433027347,
+        -0.01730490619377332
+      ],
+      "amplitude_bias": 0.008560978326635493,
+      "phase_bias": -0.009592001972808146,
+      "coverage": 0.945
+    }
+  },
+  "veto_edges": {
+    "4": {
+      "target": [
+        -0.051069371220922984,
+        0.05549293088183318
+      ],
+      "rejection": 0.994,
+      "control_rejection": 0.047,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.05033746625646057,
+        0.0551277960099156
+      ],
+      "amplitude_bias": 0.0010237702416144856,
+      "phase_bias": 0.0024663787455062244,
+      "coverage": 0.9465
+    },
+    "6": {
+      "target": [
+        -0.03322551573363987,
+        -0.0003550053455877648
+      ],
+      "rejection": 0.3515,
+      "control_rejection": 0.0535,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.03292341008848267,
+        -0.00019631029783666359
+      ],
+      "amplitude_bias": 0.007874027736346698,
+      "phase_bias": -0.04325875668916451,
+      "coverage": 0.9495
+    },
+    "8": {
+      "target": [
+        -0.03574432167806517,
+        -0.042155375784663274
+      ],
+      "rejection": 0.213,
+      "control_rejection": 0.048,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        -0.03651349970746428,
+        -0.04116295338434641
+      ],
+      "amplitude_bias": 0.02402607498637819,
+      "phase_bias": 0.12192637707057566,
+      "coverage": 0.95
+    }
+  },
+  "binning": {
+    "4": {
+      "target": [
+        0.09982874403988443,
+        -0.0002875795566826231
+      ],
+      "rejection": 1.0,
+      "control_rejection": 0.0535,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.09953616957373145,
+        -0.0007272227910358023
+      ],
+      "amplitude_bias": 0.0009624955195982748,
+      "phase_bias": 0.0050279942868112675,
+      "coverage": 0.945
+    },
+    "6": {
+      "target": [
+        0.09973289472121671,
+        -0.0002195935306348735
+      ],
+      "rejection": 0.9995,
+      "control_rejection": 0.0525,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.0997003937399431,
+        -0.0007305529900692871
+      ],
+      "amplitude_bias": 0.0024867536105609017,
+      "phase_bias": -0.0054721256054106725,
+      "coverage": 0.9415
+    },
+    "8": {
+      "target": [
+        0.09980293948251708,
+        -0.0038944788557217663
+      ],
+      "rejection": 0.679,
+      "control_rejection": 0.057,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.09775255342560611,
+        -0.0016738341964156707
+      ],
+      "amplitude_bias": 0.013874718242652392,
+      "phase_bias": -0.039487349737249544,
+      "coverage": 0.9495
+    }
+  },
+  "smooth8": {
+    "4": {
+      "target": [
+        0.08067461711628536,
+        0.1588199110011477
+      ],
+      "rejection": 1.0,
+      "control_rejection": 0.053,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.08123109468933647,
+        0.15882693421727537
+      ],
+      "amplitude_bias": 0.0009912529393408809,
+      "phase_bias": 0.0021645813633784966,
+      "coverage": 0.9405
+    },
+    "6": {
+      "target": [
+        0.057362454922219926,
+        0.201731653351278
+      ],
+      "rejection": 1.0,
+      "control_rejection": 0.049,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.058030880483728446,
+        0.2020086130191744
+      ],
+      "amplitude_bias": 0.0015538408981098928,
+      "phase_bias": 0.00555460244068609,
+      "coverage": 0.941
+    },
+    "8": {
+      "target": [
+        0.003799673088777931,
+        0.0018927082720069793
+      ],
+      "rejection": 0.0575,
+      "control_rejection": 0.049,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.004023809399235751,
+        0.002333876919524021
+      ],
+      "amplitude_bias": 0.057234349864524525,
+      "phase_bias": -0.11217804369200388,
+      "coverage": 0.943
+    }
+  },
+  "shared_with_split": {
+    "4": {
+      "target": [
+        0.0004967943805622464,
+        0.00042157085835266
+      ],
+      "rejection": 0.043,
+      "control_rejection": 1.0,
+      "strong_control_weak_contrast": 0.4995,
+      "mean_beta": [
+        0.0004671094111582358,
+        0.0007974086237011149
+      ],
+      "amplitude_bias": 0.019173837836069768,
+      "phase_bias": null,
+      "coverage": 0.9575
+    },
+    "6": {
+      "target": [
+        0.0006169303176898572,
+        0.00035205759816116396
+      ],
+      "rejection": 0.0495,
+      "control_rejection": 1.0,
+      "strong_control_weak_contrast": 0.393,
+      "mean_beta": [
+        0.0009206207879627883,
+        0.00037274965666183354
+      ],
+      "amplitude_bias": 0.025251449551379933,
+      "phase_bias": null,
+      "coverage": 0.951
+    },
+    "8": {
+      "target": [
+        0.00044682797761764695,
+        0.005524856432364129
+      ],
+      "rejection": 0.054,
+      "control_rejection": 0.9775,
+      "strong_control_weak_contrast": 0.0,
+      "mean_beta": [
+        0.0008193069600497304,
+        0.006332652522719383
+      ],
+      "amplitude_bias": 0.05469144472648045,
+      "phase_bias": 0.16364735379838832,
+      "coverage": 0.9485
+    }
+  }
+}
