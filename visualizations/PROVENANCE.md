@@ -31,13 +31,15 @@ PRs 13 and 19 were not named in the brief. They hold the phase diagnostics used 
 
 |Figure|Quantity|
 |---|---|
-|1|$r_i=(N_i-B_i)/\sqrt{B_i}$. Ribbons are a Gaussian average with a width of 4 bins inside each retained segment. LHCb uses a Poisson fit with $\log\mu$ a Chebyshev polynomial of degree 6|
-|1, lower panel|$z-QQ^\top z$, where $Q$ spans $\sqrt B$ times the named basis and $z$ is the archived G2 residual|
-|2|Radius $\propto m$ or $q^2$, angle $kx$, crests at $x_n=(2\pi n+\varphi)/k$|
+|1|Position in a turn: $(kx-\varphi)/2\pi$ modulo 1. Expected counts are the archived degree-7 backgrounds of the four files, split over the folded bins by overlap. LHCb uses a Poisson fit with $\log\mu$ a Chebyshev polynomial of degree 6|
+|1, lower panel|$z-QQ^\top z$, where $Q$ spans $\sqrt B$ times the named basis and $z$ is the archived residual of each file, folded and divided by the expected counts|
+|2|Radius $\propto\sqrt m$, angle $kx$, crests at $x_n=(2\pi n+\varphi)/k$. Turn amplitude: weighted fit of $N/B-1=c+g\cos(kx-\varphi)$ inside one turn|
 |3|$r=c+a\cos kx+b\sin kx$, amplitude $\sqrt{a^2+b^2}$, phase $\mathrm{atan2}(b,a)$. G2: $r=c+A\cos(kx-\varphi)$, $A\ge0$|
-|4|$I=s^\top(\mathbb 1-XX^+)s$, $\hat A=s^\top(\mathbb 1-XX^+)z/I$, angle $\arcsin\sqrt{I/I_0}$, profile height $\min(\lvert A-\hat A\rvert\sqrt I,\,8)$|
+|4|$I=s^\top(\mathbb 1-XX^+)s$. Landscape: squared length of the refitted residual along both quadratures after these are projected off the background space|
 |5|Spectra: $\log\mu=\text{smooth}+a\cos k\ell+b\sin k\ell$. Contrasts: the same with $\mathrm{logit}\,p$, binomial given the bin total. $T=2\Delta\log L$, $\psi=\mathrm{atan2}(-b,a)$, turns $n=k\Delta\ell_A/2\pi$|
-|6|CMS: $A+e=0.8969\pm0.0423$. LHCb, first order: $a_W=f a_S+(1-f)(a_B+\delta)$|
+|6|CMS: $A+e=0.8969\pm0.0423$. LHCb, first order: $a_W=f a_S+(1-f)(a_B+\delta)$. Crests beyond the data: $m_n=e^{(2\pi n+\varphi)/k}$|
+
+The folds, the turn amplitudes, the landscape and the crests beyond 120 GeV were computed for these figures from archived residuals and frozen constants. They are not in either analysis repository.
 
 ## Statistical references
 
@@ -53,11 +55,13 @@ PRs 13 and 19 were not named in the brief. They hold the phase diagnostics used 
 
 ## Choices made for display only
 
-* The 3D placement, heights, bead sizes and light are display choices. Coordinates and shapes come from [science.py](atlas/science.py).
-* Colour saturates at ±2σ on residuals. Heights do not.
-* Figure 6 template heights use the square root of a 7-bin average, scaled to each sample's own maximum.
-* Figure 4 profiles stop at 8 standard errors.
-* The typeface is IBM Plex Sans, merged and renamed Atlas Sans under its [licence](assets/fonts/OFL.txt).
+* Brightness counts threads, then follows a film-like curve, so dense regions tend to ivory. Read numbers from the axes, not from brightness.
+* LHCb events have a random position inside their bin, because only binned counts are archived. The seed is fixed.
+* Departures from the smooth background are drawn 1.5 times larger in figure 2 and 1.7 times larger in figure 5.
+* Figure 2 filaments use a Gaussian average with a width of 3 bins (CMS) or 5 bins (LHCb), and figure 5 filaments 4 bins. No average crosses an excluded window.
+* Figure 5 draws 15,000 filaments per cylinder, in proportion to the counts.
+* Figure 6 heights use the square root. Negative simulation weights that remain after a 7-bin average are drawn as zero.
+* The typeface is [Inter](https://github.com/rsms/inter) 4.1, unmodified, under its [licence](assets/inter/OFL.txt).
 
 ## Inputs
 

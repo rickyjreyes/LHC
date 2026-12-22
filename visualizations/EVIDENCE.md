@@ -7,11 +7,12 @@ Colour carries status in every figure. Nothing changes status between figures.
 |![](assets/key/measured.svg)|Measured|Counts, or quantities computed directly from them|
 |![](assets/key/background.svg)|Assumption|A fitted smooth background|
 |![](assets/key/wave.svg)|Conditional finding|A fixed-frequency wave, valid only for the stated background|
+|![](assets/key/trough.svg)|Conditional finding|Trough half of that wave, or density below the smooth background|
 |![](assets/key/control.svg)|Control or failed transfer|Negative controls, sidebands and the rejected LHCb prediction|
 |![](assets/key/simulation.svg)|Simulation|Generated events or pseudo-spectra|
 |![](assets/key/hypothetical.svg)|Hypothetical|Conceptual drawing without data|
 
-On residual ribbons and fins, gold is above the smooth fit and blue is below it. In figure 4, red marks the zero-amplitude hypothesis.
+Threads in figures 1 and 3 are gold or blue by their phase alone. Filaments in figures 2 and 5 are gold or blue by the smoothed density. In figure 4 the blue curtains are refits with other backgrounds. In figure 6 the dashed gold wave is an extrapolation, not a result.
 
 ## Empirical results
 
@@ -27,6 +28,7 @@ On residual ribbons and fins, gold is above the smooth fit and blue is below it.
 |---|---|---|
 |H1 Δχ² 75.76 at the selected frequency|Best of 1,000 frequencies, degree-7 background|3|
 |H2 118.9 and G1 115.9 at that frequency|Degree-7 background, free phase|3|
+|CMS crest half 44,428 pairs against 41,717 expected|Degree-7 background, four files added, one of which chose the frequency|1|
 |G2 126.2832399542, positive amplitude 0.971|Degree-7 background, phase from H2 and G1|3, 4|
 |Coherent LHCb amplitudes 0.18, 0.28 and 0.14|Degree-6 background, free phase, already unblinded|5|
 
@@ -37,6 +39,9 @@ These scores come from different data, phases and models. They are never added o
 |Result|Figure|
 |---|---|
 |LHCb with CMS frequency, phase and sign fixed: amplitude 0, $p=1$|2, 3|
+|LHCb crest half 7,189 candidates against 7,387 expected|1|
+|CMS turns are unequal: 7%, 4%, 7%, 11%, and 44% around the excluded Z window|2|
+|Best free G2 score falls from 182 to 55 between background degrees 7 and 8, first order|4|
 |LHCb signal against both sidebands: $p=0.49255$ at degree 6, 0.99930 at degree 4, 0.0001 at degree 8|5|
 |Lower against upper sideband, no signal: $T=116.79$, larger than every signal comparison|5|
 |LHCb phase rotates with background degree and differs by 51° between run periods at degree 6|3|

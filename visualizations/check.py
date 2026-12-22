@@ -2,7 +2,7 @@
 
 Recomputes the numbers that the figures draw, compares them with the archived
 results, and writes CHECK.md and check.json. Exits with status 1 on any failure.
-Needs no Blender. python render.py --anchors repeats the 3D geometry separately.
+python draw.py --verify draws the figures again and compares the pixels.
 """
 import base64
 import csv
@@ -62,6 +62,19 @@ def cms():
     near(g, "G2 locked amplitude, audit rerun", q["A"], old["positive_amplitude"], 1e-10, "g2_locked")
     near(g, "G2 locked score, audit rerun", q["dchi2"], old["delta_chi2"], 1e-8, "g2_locked")
     near(g, "G2 locked score, against the historical record", q["dchi2"], S.DCHI2_G2, 0.0083, "g2_record; known replay difference")
+    # q and old above belong to G2, the last file.
+    best = S.own_best()
+    for f in S.FILES:
+        w, d = S.scan(f)
+        near(g, f"{f}: frequency of its own best score", w[d.argmax()], best[f][0], 0, f"{f}_summary")
+        near(g, f"{f}: its own best score", d.max(), best[f][1], 1e-8, f"{f}_summary")
+    a, H = S.cms_all(), S.halves()
+    n = sum(((v := I.masses(f)) >= 2).sum() - (v > 120).sum() for f in S.FILES)
+    near(g, "threads in the four files", n, a["n"].sum(), 0, "masses against spectra")
+    near(g, "folded halves add up to the retained pairs", sum(o for o, _ in H["cms"]), a["n"][a["keep"]].sum(), 0, "spectra")
+    near(g, "retained pairs", a["n"][a["keep"]].sum(), 74966, 0, "spectra")
+    near(g, "folding keeps the expected total", S.fold_bins(S.OMEGA * a["x"][a["keep"]] - S.PHI, S.OMEGA * a["half"], a["b"][a["keep"]], 72).sum(),
+         a["b"][a["keep"]].sum(), 1e-6, "spectra")
     near(g, "bin width in ln m", np.ptp(s["x"]) / 349, dx, 1e-12, "G2_spectrum")
 
 
@@ -132,12 +145,15 @@ def detector():
     near(g, "wave kept after simulated smearing (this package)", S.resolution_factor(), 0.987, 5e-4, "pr19_migration")
 
 
-def upright(path, jpg):
+def pictures(stem, height):
+    """The light layer must be the same JPEG in the SVG and the PDF, upright, on the full page."""
     import pikepdf
-    with pikepdf.open(path) as pdf:
-        page = pdf.pages[0]
+    svg = re.search(r'data:image/jpeg;base64,([^"]+)"', Path(stem + ".svg").read_text())[1]
+    with pikepdf.open(stem + ".pdf") as pdf:
         images = [o.read_raw_bytes() for o in pdf.objects if isinstance(o, pikepdf.Stream) and o.get("/Subtype") == "/Image"]
-        return images == [jpg] and b"1152 0 0 720 0 0 cm" in page.Contents.read_bytes()
+        place = re.search(rb"([\d.-]+) 0 0 ([\d.-]+) [\d.-]+ [\d.-]+ cm\s+/\w+ Do", pdf.pages[0].Contents.read_bytes())
+        full = place and abs(float(place[1]) - 1152) < 0.01 and abs(float(place[2]) - 72 * height) < 0.01
+    return images == [base64.b64decode(svg)] and bool(full)
 
 
 def package():
@@ -154,13 +170,13 @@ def package():
                 except ValueError:
                     ok = False
         true(g, f"derived/{name}.csv regenerates", ok)
-    for n in range(1, 7):
-        jpg = (HERE / f"plates/fig{n}.jpg").read_bytes()
-        stem = next((HERE / "figures").glob(f"fig{n}_*.png")).with_suffix("")
-        from PIL import Image
-        true(g, f"{stem.name}.png is 3840 × 2400", Image.open(str(stem) + ".png").size == (3840, 2400))
-        true(g, f"{stem.name}.svg holds the stored plate", base64.b64encode(jpg).decode() in Path(str(stem) + ".svg").read_text())
-        true(g, f"{stem.name}.pdf holds the stored plate, upright and full page", upright(Path(str(stem) + ".pdf"), jpg))
+    from PIL import Image
+    from draw import FIGS
+    for n, (name, height) in FIGS.items():
+        stem = str(HERE / f"figures/fig{n}_{name}")
+        size = (3840, round(240 * height))
+        true(g, f"fig{n}_{name}.png is {size[0]} × {size[1]}", Image.open(stem + ".png").size == size)
+        true(g, f"fig{n}_{name}: SVG and PDF hold the same light layer, upright and full page", pictures(stem, height))
 
 
 def untouched():

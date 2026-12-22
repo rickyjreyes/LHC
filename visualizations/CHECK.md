@@ -1,6 +1,6 @@
 # Regeneration check
 
-166 of 166 checks pass. Written by `python check.py`.
+178 of 178 checks pass. Written by `python check.py`.
 
 Sources are the keys of [inputs.lock.json](inputs.lock.json), which gives repository, commit, path and SHA256.
 
@@ -41,6 +41,18 @@ Sources are the keys of [inputs.lock.json](inputs.lock.json), which gives reposi
 |G2 locked amplitude, audit rerun|0.9708301027|0.9708301027|1e-10|g2_locked|pass|
 |G2 locked score, audit rerun|126.2750007|126.2750007|1e-08|g2_locked|pass|
 |G2 locked score, against the historical record|126.2750007|126.28324|0.0083|g2_record; known replay difference|pass|
+|H1: frequency of its own best score|7.025825826|7.025825826|0|H1_summary|pass|
+|H1: its own best score|75.7611713|75.7611713|1e-08|H1_summary|pass|
+|H2: frequency of its own best score|6.563963964|6.563963964|0|H2_summary|pass|
+|H2: its own best score|128.5604205|128.5604205|1e-08|H2_summary|pass|
+|G1: frequency of its own best score|7.410710711|7.410710711|0|G1_summary|pass|
+|G1: its own best score|144.1265874|144.1265874|1e-08|G1_summary|pass|
+|G2: frequency of its own best score|7.333733734|7.333733734|0|G2_summary|pass|
+|G2: its own best score|155.3995105|155.3995105|1e-08|G2_summary|pass|
+|threads in the four files|139710|139710|0|masses against spectra|pass|
+|folded halves add up to the retained pairs|74966|74966|0|spectra|pass|
+|retained pairs|74966|74966|0|spectra|pass|
+|folding keeps the expected total|75274.76526|75274.76526|1e-06|spectra|pass|
 |bin width in ln m|0.01169812732|0.01169812732|1e-12|G2_spectrum|pass|
 
 ## Background identifiability
@@ -166,37 +178,37 @@ Sources are the keys of [inputs.lock.json](inputs.lock.json), which gives reposi
 |derived/fig1_cms_residuals.csv regenerates|||||pass|
 |derived/fig1_lhcb_residuals.csv regenerates|||||pass|
 |derived/fig1_background_freedom.csv regenerates|||||pass|
+|derived/fig1_cms_fold.csv regenerates|||||pass|
+|derived/fig1_halves.csv regenerates|||||pass|
 |derived/fig2_crests.csv regenerates|||||pass|
 |derived/fig2_fig5_turns.csv regenerates|||||pass|
+|derived/fig2_turns.csv regenerates|||||pass|
+|derived/fig3_scans.csv regenerates|||||pass|
 |derived/fig3_h1_scan.csv regenerates|||||pass|
 |derived/fig3_chain.csv regenerates|||||pass|
 |derived/fig3_lhcb_phase_by_degree.csv regenerates|||||pass|
 |derived/fig4_projection.csv regenerates|||||pass|
+|derived/fig4_landscape.csv regenerates|||||pass|
 |derived/fig4_backgrounds.csv regenerates|||||pass|
 |derived/fig4_trials.csv regenerates|||||pass|
 |derived/fig5_fits.csv regenerates|||||pass|
 |derived/fig5_beads.csv regenerates|||||pass|
 |derived/fig5_tests.csv regenerates|||||pass|
 |derived/fig6_joint.csv regenerates|||||pass|
+|derived/fig6_crests_outside_range.csv regenerates|||||pass|
 |derived/fig6_mixture.csv regenerates|||||pass|
-|fig1_spectra_and_residuals.png is 3840 × 2400|||||pass|
-|fig1_spectra_and_residuals.svg holds the stored plate|||||pass|
-|fig1_spectra_and_residuals.pdf holds the stored plate, upright and full page|||||pass|
-|fig2_log_phase_geometry.png is 3840 × 2400|||||pass|
-|fig2_log_phase_geometry.svg holds the stored plate|||||pass|
-|fig2_log_phase_geometry.pdf holds the stored plate, upright and full page|||||pass|
-|fig3_frozen_harmonic_validation.png is 3840 × 2400|||||pass|
-|fig3_frozen_harmonic_validation.svg holds the stored plate|||||pass|
-|fig3_frozen_harmonic_validation.pdf holds the stored plate, upright and full page|||||pass|
-|fig4_background_identifiability.png is 3840 × 2400|||||pass|
-|fig4_background_identifiability.svg holds the stored plate|||||pass|
-|fig4_background_identifiability.pdf holds the stored plate, upright and full page|||||pass|
-|fig5_lhcb_controls_and_failed_transfer.png is 3840 × 2400|||||pass|
-|fig5_lhcb_controls_and_failed_transfer.svg holds the stored plate|||||pass|
-|fig5_lhcb_controls_and_failed_transfer.pdf holds the stored plate, upright and full page|||||pass|
-|fig6_physical_origin_constraints.png is 3840 × 2400|||||pass|
-|fig6_physical_origin_constraints.svg holds the stored plate|||||pass|
-|fig6_physical_origin_constraints.pdf holds the stored plate, upright and full page|||||pass|
+|fig1_spectra_and_residuals.png is 3840 × 2856|||||pass|
+|fig1_spectra_and_residuals: SVG and PDF hold the same light layer, upright and full page|||||pass|
+|fig2_log_phase_geometry.png is 3840 × 3072|||||pass|
+|fig2_log_phase_geometry: SVG and PDF hold the same light layer, upright and full page|||||pass|
+|fig3_frozen_harmonic_validation.png is 3840 × 3288|||||pass|
+|fig3_frozen_harmonic_validation: SVG and PDF hold the same light layer, upright and full page|||||pass|
+|fig4_background_identifiability.png is 3840 × 3288|||||pass|
+|fig4_background_identifiability: SVG and PDF hold the same light layer, upright and full page|||||pass|
+|fig5_lhcb_controls_and_failed_transfer.png is 3840 × 3072|||||pass|
+|fig5_lhcb_controls_and_failed_transfer: SVG and PDF hold the same light layer, upright and full page|||||pass|
+|fig6_physical_origin_constraints.png is 3840 × 3444|||||pass|
+|fig6_physical_origin_constraints: SVG and PDF hold the same light layer, upright and full page|||||pass|
 
 ## Frozen repository content
 

@@ -253,6 +253,114 @@
  },
  {
   "group": "CMS spectra and fits",
+  "check": "H1: frequency of its own best score",
+  "got": 7.025825825825827,
+  "archived": 7.025825825825827,
+  "tolerance": 0,
+  "source": "H1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H1: its own best score",
+  "got": 75.76117129878673,
+  "archived": 75.76117129878673,
+  "tolerance": 1e-08,
+  "source": "H1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H2: frequency of its own best score",
+  "got": 6.563963963963964,
+  "archived": 6.563963963963964,
+  "tolerance": 0,
+  "source": "H2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H2: its own best score",
+  "got": 128.56042054541365,
+  "archived": 128.5604205454133,
+  "tolerance": 1e-08,
+  "source": "H2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G1: frequency of its own best score",
+  "got": 7.4107107107107115,
+  "archived": 7.4107107107107115,
+  "tolerance": 0,
+  "source": "G1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G1: its own best score",
+  "got": 144.1265874340619,
+  "archived": 144.12658743406166,
+  "tolerance": 1e-08,
+  "source": "G1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2: frequency of its own best score",
+  "got": 7.333733733733734,
+  "archived": 7.333733733733734,
+  "tolerance": 0,
+  "source": "G2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2: its own best score",
+  "got": 155.39951045642476,
+  "archived": 155.3995104564243,
+  "tolerance": 1e-08,
+  "source": "G2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "threads in the four files",
+  "got": 139710.0,
+  "archived": 139710.0,
+  "tolerance": 0,
+  "source": "masses against spectra",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "folded halves add up to the retained pairs",
+  "got": 74966.0,
+  "archived": 74966.0,
+  "tolerance": 0,
+  "source": "spectra",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "retained pairs",
+  "got": 74966.0,
+  "archived": 74966.0,
+  "tolerance": 0,
+  "source": "spectra",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "folding keeps the expected total",
+  "got": 75274.76526469561,
+  "archived": 75274.7652646956,
+  "tolerance": 1e-06,
+  "source": "spectra",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
   "check": "bin width in ln m",
   "got": 0.011698127320634574,
   "archived": 0.011698127320634572,
@@ -1198,6 +1306,24 @@
  },
  {
   "group": "Published files",
+  "check": "derived/fig1_cms_fold.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig1_halves.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
   "check": "derived/fig2_crests.csv regenerates",
   "got": null,
   "archived": null,
@@ -1208,6 +1334,24 @@
  {
   "group": "Published files",
   "check": "derived/fig2_fig5_turns.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig2_turns.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig3_scans.csv regenerates",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1244,6 +1388,15 @@
  {
   "group": "Published files",
   "check": "derived/fig4_projection.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig4_landscape.csv regenerates",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1306,6 +1459,15 @@
  },
  {
   "group": "Published files",
+  "check": "derived/fig6_crests_outside_range.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
   "check": "derived/fig6_mixture.csv regenerates",
   "got": null,
   "archived": null,
@@ -1315,7 +1477,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig1_spectra_and_residuals.png is 3840 × 2400",
+  "check": "fig1_spectra_and_residuals.png is 3840 × 2856",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1324,7 +1486,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig1_spectra_and_residuals.svg holds the stored plate",
+  "check": "fig1_spectra_and_residuals: SVG and PDF hold the same light layer, upright and full page",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1333,7 +1495,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig1_spectra_and_residuals.pdf holds the stored plate, upright and full page",
+  "check": "fig2_log_phase_geometry.png is 3840 × 3072",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1342,7 +1504,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig2_log_phase_geometry.png is 3840 × 2400",
+  "check": "fig2_log_phase_geometry: SVG and PDF hold the same light layer, upright and full page",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1351,7 +1513,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig2_log_phase_geometry.svg holds the stored plate",
+  "check": "fig3_frozen_harmonic_validation.png is 3840 × 3288",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1360,7 +1522,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig2_log_phase_geometry.pdf holds the stored plate, upright and full page",
+  "check": "fig3_frozen_harmonic_validation: SVG and PDF hold the same light layer, upright and full page",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1369,7 +1531,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig3_frozen_harmonic_validation.png is 3840 × 2400",
+  "check": "fig4_background_identifiability.png is 3840 × 3288",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1378,7 +1540,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig3_frozen_harmonic_validation.svg holds the stored plate",
+  "check": "fig4_background_identifiability: SVG and PDF hold the same light layer, upright and full page",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1387,7 +1549,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig3_frozen_harmonic_validation.pdf holds the stored plate, upright and full page",
+  "check": "fig5_lhcb_controls_and_failed_transfer.png is 3840 × 3072",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1396,7 +1558,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig4_background_identifiability.png is 3840 × 2400",
+  "check": "fig5_lhcb_controls_and_failed_transfer: SVG and PDF hold the same light layer, upright and full page",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1405,7 +1567,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig4_background_identifiability.svg holds the stored plate",
+  "check": "fig6_physical_origin_constraints.png is 3840 × 3444",
   "got": null,
   "archived": null,
   "tolerance": null,
@@ -1414,61 +1576,7 @@
  },
  {
   "group": "Published files",
-  "check": "fig4_background_identifiability.pdf holds the stored plate, upright and full page",
-  "got": null,
-  "archived": null,
-  "tolerance": null,
-  "source": "",
-  "ok": true
- },
- {
-  "group": "Published files",
-  "check": "fig5_lhcb_controls_and_failed_transfer.png is 3840 × 2400",
-  "got": null,
-  "archived": null,
-  "tolerance": null,
-  "source": "",
-  "ok": true
- },
- {
-  "group": "Published files",
-  "check": "fig5_lhcb_controls_and_failed_transfer.svg holds the stored plate",
-  "got": null,
-  "archived": null,
-  "tolerance": null,
-  "source": "",
-  "ok": true
- },
- {
-  "group": "Published files",
-  "check": "fig5_lhcb_controls_and_failed_transfer.pdf holds the stored plate, upright and full page",
-  "got": null,
-  "archived": null,
-  "tolerance": null,
-  "source": "",
-  "ok": true
- },
- {
-  "group": "Published files",
-  "check": "fig6_physical_origin_constraints.png is 3840 × 2400",
-  "got": null,
-  "archived": null,
-  "tolerance": null,
-  "source": "",
-  "ok": true
- },
- {
-  "group": "Published files",
-  "check": "fig6_physical_origin_constraints.svg holds the stored plate",
-  "got": null,
-  "archived": null,
-  "tolerance": null,
-  "source": "",
-  "ok": true
- },
- {
-  "group": "Published files",
-  "check": "fig6_physical_origin_constraints.pdf holds the stored plate, upright and full page",
+  "check": "fig6_physical_origin_constraints: SVG and PDF hold the same light layer, upright and full page",
   "got": null,
   "archived": null,
   "tolerance": null,

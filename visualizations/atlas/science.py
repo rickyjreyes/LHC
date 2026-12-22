@@ -315,13 +315,13 @@ def joint():
     return {r["model"]: (r["A"], r["conditional_SE"]) for r in inputs.rows("pr19_joint")}
 
 
-def leftover(family, size):
-    """G2 residual after the background is refitted locally with more freedom.
+def leftover(family, size, label="G2"):
+    """Residual after the background is refitted locally with more freedom.
 
     Same first-order convention as projection(): the archived degree-7 residual
     minus its projection on the nuisance space of the named model.
     """
-    s = spectrum("G2")
+    s = spectrum(label)
     k = s["keep"]
     x, b, z = s["x"][k], s["b"][k], s["r"][k]
     u = (x - x.min()) / np.ptp(x)
@@ -360,3 +360,115 @@ def own_best():
     """Archived best frequency of each CMS file when its own scan is free."""
     return {f: (d["omega"], d["delta_chi2"]) for f in FILES
             for d in [inputs.obj(f + "_summary")["best_scan"]]}
+
+
+# ---------------------------------------------------------------- folds
+
+TAU = 2 * np.pi
+
+
+def fold(phase):
+    """Position inside one turn, 0 to 1, with the crest at one half."""
+    return (np.asarray(phase) / TAU + 0.5) % 1
+
+
+def fold_bins(phase, half, value, n):
+    """Sum binned values over n phase bins, splitting each source bin by overlap."""
+    sub = 64
+    off = (np.arange(sub) + 0.5) / sub * 2 - 1
+    p = fold(phase[:, None] + half * off)
+    return np.bincount((p * n).astype(int).ravel() % n, np.repeat(value / sub, sub), n)
+
+
+def cms_all():
+    """The four files added. Each keeps its own archived background."""
+    s = [spectrum(f) for f in FILES]
+    k = s[0]["keep"]
+    assert all((d["keep"] == k).all() for d in s)
+    n, b = sum(d["n"] for d in s), sum(d["b"] for d in s)
+    root = sum(np.sqrt(d["b"]) for d in s)
+    return dict(m=s[0]["m"], x=s[0]["x"], keep=k, n=n, b=b, half=np.log(60) / 700,
+                wave=joint_amplitude() * root / b)
+
+
+def joint_amplitude():
+    return float(joint()["known_OS"][0])
+
+
+def excess(family, size):
+    """Four-file counts minus the refitted background, retained bins only."""
+    return sum(leftover(family, size, f) * np.sqrt(spectrum(f)["b"][spectrum(f)["keep"]]) for f in FILES)
+
+
+def halves():
+    """Counts within a quarter turn of the predicted crest, and in the other half."""
+    a = cms_all()
+    k = a["keep"]
+    c = np.cos(OMEGA * a["x"] - PHI) > 0
+    s = lhcb()
+    m = np.exp(rate_fit(s["x"], s["window"], 6)["null"])
+    d = np.cos(K * s["x"] + PSI) > 0
+    return dict(cms=[(a["n"][k & q].sum(), a["b"][k & q].sum()) for q in (c, ~c)],
+                lhcb=[(s["window"][q].sum(), m[q].sum()) for q in (d, ~d)])
+
+
+def turns_cms():
+    """In-phase relative amplitude of each turn of the frozen wave, four files added.
+
+    Weighted fit of N/B - 1 = c + g cos(OMEGA x - PHI) inside one turn.
+    """
+    a = cms_all()
+    th = OMEGA * a["x"] - PHI
+    return _turns(th, a["keep"], a["n"], a["b"])
+
+
+def turns_lhcb():
+    """The same for the signal window, about its own degree-6 phase."""
+    s = lhcb()
+    f = rate_fit(s["x"], s["window"], 6)
+    return _turns(K * s["x"] + f["psi"], np.ones(len(s["x"]), bool), s["window"], np.exp(f["null"]))
+
+
+def _turns(th, keep, n, b):
+    t = np.floor(th / TAU + 0.5).astype(int)
+    out = []
+    for i in np.unique(t[keep]):
+        m = keep & (t == i)
+        X = np.sqrt(b[m])[:, None] * np.column_stack([np.ones(m.sum()), np.cos(th[m])])
+        cov = np.linalg.inv(X.T @ X)
+        g = cov @ X.T @ ((n - b) / np.sqrt(b))[m]
+        out.append(dict(turn=int(i), g=g[1], se=np.sqrt(cov[1, 1]), bins=int(m.sum())))
+    return out
+
+
+def scan(label):
+    """Free-phase score of one file on the archived frequency grid."""
+    s = spectrum(label)
+    x, r = s["x"][s["keep"]], s["r"][s["keep"]]
+    w = inputs.table("h1_scan")["omega"]
+    return w, np.array([quadratures(x, r, v)["dchi2"] for v in w])
+
+
+def landscape(sizes, family="polynomial", label="G2"):
+    """Free-phase score at every frequency after the background is refitted.
+
+    First order, PR 18 convention: both quadratures are projected off the
+    nuisance space before the residual is fitted.
+    """
+    s = spectrum(label)
+    k = s["keep"]
+    x, b, z = s["x"][k], s["b"][k], s["r"][k]
+    w = inputs.table("h1_scan")["omega"]
+    w = w[w <= 40]
+    out = []
+    for d in sizes:
+        v = np.polynomial.chebyshev.chebvander(2 * (x - x.min()) / np.ptp(x) - 1, d)
+        q = np.linalg.qr(np.column_stack([np.ones(len(x)), np.sqrt(b)[:, None] * v]))[0]
+        rest = z - q @ (q.T @ z)
+        gain = []
+        for f in w:
+            t = np.column_stack([np.cos(f * x), np.sin(f * x)])
+            t = np.linalg.qr(t - q @ (q.T @ t))[0]
+            gain.append(np.sum((t.T @ rest) ** 2))
+        out.append(gain)
+    return w, np.array(out)
