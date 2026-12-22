@@ -113,3 +113,21 @@ From transfer/discrimination using NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10
     (cd .. && python -m unittest -v)
 
 The scripts require the parent PR and original CSV. No network, ROOT files or external covariance are required for these retrospective diagnostics.
+
+## Follow-up on background transfer
+
+Run `OPENBLAS_NUM_THREADS=1 python interpolation.py` from this directory. This retrospective sensitivity analysis replaces the fixed log harmonic midpoint with t hL+(1−t) hU for 0≤t≤1. It profiles t separately under H1 and H3 using 21 evenly spaced weights followed by bounded refinement around each model's lowest grid point. All smooth coefficients and allowed quadratures are refitted. Frequency remains fixed. The resulting T is twice the difference of minimized negative log likelihoods. [Full numerical output](interpolation.json) includes the grid in ascending t order.
+
+|Degree|Assumed fraction|Midpoint T|Profiled T|H1 weight|H3 weight|
+|---|---:|---:|---:|---:|---:|
+|4|.2|.907|3.542|.602|1|
+|4|.5|22.856|4.797|1|1|
+|4|.8|77.290|56.246|1|1|
+|6|.2|.566|5.708|.626|1|
+|6|.5|19.500|4.880|1|1|
+|6|.8|68.524|52.963|1|1|
+|8|.2|19.446|21.152|1|0|
+|8|.5|8.382|10.622|1|0|
+|8|.8|7.422|6.658|1|0|
+
+Relaxing the midpoint changes the evidence in both directions. An endpoint selects a single side's log harmonic for the window background. Neither the endpoint nor the assumed fraction is an independent calibration. Boundary fits and baseline lack of fit make ordinary chi-square calibration unreliable. No extra p-values or discovery significance are assigned. Earlier multiplicity accounting refers only to the original family. Classification remains SIGNAL_NOT_IDENTIFIABLE.
