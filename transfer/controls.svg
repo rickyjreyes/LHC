@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="320">
+<rect width="100%" height="100%" fill="#f5f8fc"/>
+<g font-family="sans-serif" font-size="16" fill="#142c44">
+<text x="20" y="34" font-weight="bold">Conditional likelihood ratio  |  2 quadratures</text>
+<text x="20" y="76">pooled6</text>
+<rect x="200" y="60" width="370" height="20" fill="#dde6ef"/>
+<rect x="200" y="60" width="4.362232547662036" height="20" fill="#097775"/>
+<text x="585" y="76">1.4148</text>
+<text x="20" y="116">pooled4</text>
+<rect x="200" y="100" width="370" height="20" fill="#dde6ef"/>
+<rect x="200" y="100" width="0.0038896611683109463" height="20" fill="#097775"/>
+<text x="585" y="116">0.0013</text>
+<text x="20" y="156">pooled8</text>
+<rect x="200" y="140" width="370" height="20" fill="#dde6ef"/>
+<rect x="200" y="140" width="88.34958580504947" height="20" fill="#097775"/>
+<text x="585" y="156">28.6539</text>
+<text x="20" y="196">low6</text>
+<rect x="200" y="180" width="370" height="20" fill="#dde6ef"/>
+<rect x="200" y="180" width="186.18534111045906" height="20" fill="#097775"/>
+<text x="585" y="196">60.3844</text>
+<text x="20" y="236">high6</text>
+<rect x="200" y="220" width="370" height="20" fill="#dde6ef"/>
+<rect x="200" y="220" width="29.292904347223764" height="20" fill="#097775"/>
+<text x="585" y="236">9.5004</text>
+<text x="20" y="276">control6</text>
+<rect x="200" y="260" width="370" height="20" fill="#dde6ef"/>
+<rect x="200" y="260" width="360.10912932539213" height="20" fill="#ad4325"/>
+<text x="585" y="276">116.7922</text>
+</g></svg>
