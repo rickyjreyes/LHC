@@ -1,6 +1,8 @@
 # First-principles study of the LHCb relations
 
-Do k = 3.5129 and the slope 1.2283 follow from density-weighted geometric rest energy, without fitting them? **No.** Start with [REPORT.md](REPORT.md).
+Do k = 3.5129 and the slope 1.2283 follow from density-weighted geometric rest energy, without fitting them? **Not with a circular loop and winding as angular momentum**, the two hypotheses tested here. Start with [REPORT.md](REPORT.md).
+
+The second study drops both hypotheses and works from the full manuscript: [collective_geometry](collective_geometry/README.md).
 
 | File | Content |
 |---|---|

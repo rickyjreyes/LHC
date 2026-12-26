@@ -1,8 +1,10 @@
 # Do the LHCb spectral relations follow from geometric confinement?
 
-**No.** The operator gives definite frequencies once the muon pair's rest energy and angular momentum are used, and they are not the recorded ones. None of the five frozen tests passed. The published decay rates show no trace of the archived LHCb wave. The slope 1.228 lies inside the range that the same search returns for spectra without a wave.
+**Not under the two hypotheses tested here.** This study assumes that the loop is a circle and that winding is angular momentum about its axis. With them the operator gives definite frequencies, and they are not the recorded ones. None of the five frozen tests passed. The published decay rates show no trace of the archived LHCb wave. The slope 1.228 lies inside the range that the same search returns for spectra without a wave.
 
-This does not test the operator as mathematics, and it does not exclude geometries that nobody has specified yet.
+**Scope.** The five failures count against these two hypotheses, which are mine and not part of the general framework. They are not a failure of density-weighted rest energy as such. P5 and the slope controls do not use the circle: they concern the archived wave and the search itself.
+
+**Update.** The full manuscript has since been read. The question of what its framework allows without a circle, and a fit that includes the ψ(4160), are in [collective_geometry/REPORT.md](collective_geometry/REPORT.md). No result below has changed.
 
 ## Order of work
 
@@ -49,7 +51,7 @@ They are corrected for efficiency and background by the experiments, which the a
   * below 8 GeV² the gain at the predicted k has p = 0.06, and at the recorded k p = 0.49;
   * about 21% of all other frequencies fit these bins better than the predicted one.
 
-  A fit that includes the resonances would settle this. It was not done.
+  A fit that includes the resonances has since been done: the gain drops to p = 0.15 to 0.36 ([collective_geometry/REPORT.md](collective_geometry/REPORT.md)).
 * A linear tilt or a shift of the coefficient C9 improves the K\* fit with one parameter each (p = 0.06 both), more than either wave does.
 
 ![Published rates](figures/fig3_published_rates.png)
@@ -118,8 +120,8 @@ A frozen test at exactly k = 7.0134 on new data would be a fair test of this ide
 
 ## Limits
 
-* The manuscript *Scale–Winding Geometry of Physical Spectra* could not be found. It is in none of the repositories, and Zenodo lists no record with that title. If it assigns other modes or another geometry to the muon pair, sections 2 and 3 of the derivation need to be redone.
+* The manuscript *Scale–Winding Geometry of Physical Spectra* was not available when this study was made. It has been read since. It assigns no loop, modes or polarization to a muon pair, so it neither confirms nor replaces the two hypotheses used here.
 * Six other papers were read after the tests (bijection, rest energy, filament reduction, Koide triangulation, C9, GWTC). Apart from the C9 paper, whose map is phenomenological, none assigns a geometry to a muon pair.
-* The circle and "winding equals angular momentum" are assumptions of this study. Another choice gives other numbers.
+* The circle and "winding equals angular momentum" are additional hypotheses of this study. Another choice gives other numbers.
 * Events, simulation and detector response were not available. Resolution and efficiency enter only through the published rates.
 * The Standard Model rates leave out the broad charmonium resonances.
