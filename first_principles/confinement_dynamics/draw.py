@@ -1,4 +1,4 @@
-"""Draw the four figures from results/. python draw.py [1|2|3|4]"""
+"""Draw the six figures from results/. python draw.py [1|2|3|4|5|6]"""
 import sys
 from pathlib import Path
 
@@ -131,6 +131,73 @@ def fig4():
     F.save(fig, "fig4_rest_energy")
 
 
+def fig5():
+    big, t = [r for f in "abc" for r in load("dyn_large_" + f)], load("dyn_tubes")[0]
+    r, l = big[-1], np.linspace(1.75, 5.25, 200)
+    R, g, B, c2 = r["R"], t["g"], t["beta"], t["c2"]
+    fig = plt.figure(figsize=(16, 8.4))
+    F.head(fig, "A ring at rest vibrates in three ways, and the straight tube predicts all of them",
+           "Lines use only the constants of a straight tube. Dots are the full field on closed rings. The remaining gap closes as 1/turns².")
+    ax = fig.add_axes([.07, .15, .39, .66])
+    for col, y, d, name in (("violet", c2 * (l ** 2 + g) / R ** 2, [x[1] for x in r["flat"]], "along the ring"), ("gold", B * l ** 2 * (l ** 2 - 1) / R ** 4, r["up"][1:], "bending out of the plane"),
+                            ("blue", B * l ** 2 * (l ** 2 - 1) ** 2 / (l ** 2 + g) / R ** 4, [x[0] for x in r["flat"]], "bending in the plane")):
+        ax.plot(l, y, color=C[col], lw=2.4)
+        ax.plot(range(2, 6), d[1:5], color=C[col], **dot)
+    ax.text(3.05, 2.4e-3, "along the ring", ha="center", weight="medium")
+    ax.text(2.95, 3.2e-5, "bending out of the plane", ha="right", weight="medium")
+    ax.text(3.3, 1.05e-5, "bending in the plane", ha="left", weight="medium")
+    ax.set(yscale="log", xlim=(1.75, 5.25), ylim=(6e-7, 1e-2), xlabel="waves around the ring, l", ylabel="frequency squared", title=f"Ring with {r['n']} turns, A = 4, b = 0.1")
+    ax.set_xticks(range(2, 6))
+    ax = fig.add_axes([.56, .15, .39, .66])
+    x = np.array([1 / q["n"] ** 2 for q in big])
+    for col, y, lim in (("gold", [q["up"][3] / q["up"][2] for q in big], 6), ("orange", [q["first_order"]["up"][1] / q["first_order"]["up"][0] for q in big], 4)):
+        f = np.polyfit(x, np.array(y) - lim, 3)
+        s = np.linspace(0, x.max(), 200)
+        ax.plot(s, np.polyval(f, s) + lim, color=C[col], lw=2.2)
+        ax.plot(x, y, color=C[col], **dot)
+        ax.axhline(lim, color=C["ink"], lw=1.1, ls=(0, (4, 3)))
+    ax.text(.0052, 6.07, "6, thin-ring limit at rest", ha="right", va="bottom", color=C["muted"])
+    ax.text(.0052, 4.07, "4, thin-ring limit when turning", ha="right", va="bottom", color=C["muted"])
+    ax.set(xlim=(-.0001, .0053), ylim=(3.2, 6.6), xlabel="1 / turns²", ylabel="second level divided by the first", title="Out-of-plane bending, first two levels")
+    ax.set_xticks([1 / q["n"] ** 2 for q in big if q["n"] in (14, 20, 28, 56)], ["14 turns", "20", "28", "56"])
+    F.key(fig, [("gold", 4, "-", "Out of the plane, at rest (frequency squared)"), ("blue", 4, "-", "In the plane"), ("violet", 4, "-", "Along the ring"), ("orange", 4, "-", "Turning phase (frequency)")])
+    F.save(fig, "fig5_ring_spectrum")
+
+
+def fig6():
+    d = load("dyn_inputs")
+    fig = plt.figure(figsize=(16, 8.4))
+    F.head(fig, "The rings fix a scale–winding frequency, but the CMS match is not evidence",
+           "The frequency follows from the shape alone for a thin ring at rest. With eight such numbers in this range, one lands this close about one time in four or five.")
+    ax = fig.add_axes([.06, .15, .39, .66])
+    ax.axhspan(7.24 - .19, 7.24 + .19, color=C["aqua"], alpha=.22, lw=0)
+    n = np.array(sorted(map(int, d["k_by_turns"])))
+    k = np.array([d["k_by_turns"][str(i)] for i in n])
+    ax.plot(n, k, color=C["gold"], lw=1.2, alpha=.6)
+    ax.plot(n, k, color=C["gold"], **dot)
+    ax.axhline(d["k_ln_m"]["rest 2,3"], color=C["gold"], lw=1.6, ls=(0, (4, 3)))
+    ax.axhline(d["k_ln_m"]["turning 2,3"], color=C["orange"], lw=1.6, ls=(0, (4, 3)))
+    ax.text(29.5, 6.9, "4π / ln 6 = 7.013, thin ring at rest", ha="right", va="top")
+    ax.text(29.5, 4.64, "2π / ln 4 = 4.532, thin turning ring", ha="right", va="bottom")
+    ax.text(8.4, 7.24, "CMS 7.24 ± 0.19", va="center")
+    ax.set(xlim=(8, 30), ylim=(4, 9.4), xlabel="turns of phase around the ring", ylabel="frequency k in ln m", title="First out-of-plane pair, at one value of the vacuum constant")
+    ax.set_xticks([10, 15, 20, 25, 30])
+    ax = fig.add_axes([.55, .15, .40, .66])
+    ax.axvspan(7.24 - .19, 7.24 + .19, color=C["aqua"], alpha=.22, lw=0)
+    for name, v in d["k_ln_m"].items():
+        kind, pair = name.split()
+        y, col = (1, "gold") if kind == "rest" else (0, "orange")
+        ax.plot([v - .19, v + .19], [y, y], color=C[col], lw=22, alpha=.4, solid_capstyle="butt")
+        ax.plot(v, y, color=C[col], **dot)
+        ax.text(v, y + .13, f"{v:.2f}", ha="center")
+        ax.text(v, y - .13, "l = " + pair.replace(",", ", "), ha="center", va="top", color=C["muted"], fontsize=11)
+    ax.set(xlim=(3.8, 17.8), ylim=(-.6, 1.6), xlabel="frequency k in ln m", title="All values that need no parameter, each ± 0.19")
+    ax.set_yticks([0, 1], ["turning", "at rest"])
+    ax.grid(axis="y", visible=False)
+    F.key(fig, [("gold", 4, "-", "Ring at rest"), ("orange", 4, "-", "Turning ring"), ("aqua", 8, "-", "Recorded CMS value, compared only, never used")])
+    F.save(fig, "fig6_scale_winding_inputs")
+
+
 if __name__ == "__main__":
-    for i in sys.argv[1:] or "1234":
+    for i in sys.argv[1:] or "123456":
         globals()[f"fig{i}"]()

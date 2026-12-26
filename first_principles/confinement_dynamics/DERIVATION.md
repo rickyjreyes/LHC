@@ -123,7 +123,7 @@ in plane: πf″(l²−1)²/2R³,  out of plane: πf′l²(l²−1)/2R².
 The circle is stable exactly when f″ > 0 and f′ > 0. l = 1 is translation and tilt. With a twist moment G and f = ½Bκ² + ½Bκ₀², mode l buckles at |G|R/B = √(l²−1), first at √3, the classical twisted-ring value.
 
 Bending also moves norm and phase along the loop. Eliminating them gives f″ = B − (3/2)Dκ², D = ∇Bᵀ(∇²e)⁻¹∇B, so **small rings can buckle in their plane and large ones should not** [F]. The out-of-plane mode agrees with the full calculation at n = 20 (1.4 against
-1.6 × 10⁻⁴) and is half of it at n = 14. The in-plane threshold is predicted at n ≈ 20 and found between 8 and 10, because the expansion is no longer small there. The report uses the full second variation of F instead.
+1.6 × 10⁻⁴) and is half of it at n = 14. The in-plane threshold is predicted at n ≈ 20 and found at 8 or 9, because the expansion is no longer small there. The report uses the full second variation of F instead.
 
 **Straight tube [N].** At the balance point (3) every mode tested (l = 0 to 3, thirteen wavelengths) is stable at A = 4, m = 998 and 1150 and at A = 1, m = 509 and 620. At A = 4, m = 900 it pinches. At m = 1317 and A = 1, m = 733 the shift mode is −1.5 × 10⁻⁴
 and −4 × 10⁻⁵, within grid error of zero.
@@ -174,12 +174,10 @@ For large n the readings separate:
 | m = (ħ/c)⟨∂ₛφ⟩ | tends to the constant ħq₀/c |
 | m = (ħ/c)⟨√(κ²+τ²)⟩ | ∝ 1/n |
 
-A time law must decide between them.
+The second-order time law of [DYNAMICS.md](DYNAMICS.md) selects the first: its conserved energy is the field energy plus m₀²M.
 
-## 9. What is missing, stated exactly
+## 9. Time
 
-> **The time part of the action, for a medium in which the static energy is F.**
-
-It cannot be derived from F, because F has no time derivatives and many time laws share the same F: the corpus itself uses a dissipative flow, a Schrödinger flow and a wave equation. Theorem 8 rules out the simplest completion. It would supply four things
-that are open now: which quantity is the rest energy (Section 8); the conserved charge that is M, and a quantum rule for its size; the coupling of the current J to light; and the frequencies of ring modes. The length 1/k_s and the numbers A and b would still
-be needed as input or from a deeper theory.
+F has no time derivatives, so it does not contain a time law. An earlier version of this section called that law missing from the theory. **That was wrong:** two energy-conserving laws are in the corpus, one of first and one of second order in time.
+[DYNAMICS.md](DYNAMICS.md) uses both. It settles which energy is conserved, how the norm is fixed at rest, and the frequencies of the ring. Still open are the choice between the two laws, a medium that makes the inertia of a ring the same in every direction,
+the coupling of J to light, and the values of 1/k_s, A and b.
