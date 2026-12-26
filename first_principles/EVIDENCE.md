@@ -33,6 +33,7 @@ A slope is a ratio of frequencies between regions. It is not a frequency, a deca
 | 31 CMS wave, fixed phase and sign | **fails**: amplitude 0, p = 1 | **frozen** | fit from bins, in `../visualizations` |
 | 32, 33 free phase | strong response | after unblinding | fit from bins, in `../visualizations` |
 | 34, 35 background degrees, deep null | 0 of 1,000 at degrees 2 to 6; 0 of 10,000 at degree 6 | after unblinding | no, needs ROOT |
+| Paper of April 2026 on C9 | k ≈ 9.2 in ln q² from digitised P5′ points | fitted | no |
 | PR 12, PR 13 | sidebands without signal respond like the signal: `TRANSFER_NOT_IDENTIFIABLE` | control | contrasts and fits, in `../visualizations` |
 
 The reruns of stages 20 to 22 agree with the archive to 11 digits or better; their p-values agree within 0.0025 (`replay.py`, `results/replay.json`).

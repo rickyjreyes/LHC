@@ -79,6 +79,22 @@ The pipeline was rerun exactly: a = 1.2282873602.
 
 It does arise from the operator, as the ratio of the lowest energies of a mode polarised in the plane of a loop and of the average over directions. That is an energy ratio. As a frequency it gives 15.50 in ln q², not 3.51, and it implies nothing for the slope. It was also found with the answer known. The operator has 718 distinct energy ratios among 43 low modes, and 96% of all numbers between 1 and 2 lie as close to one of them as 1.2283 lies to √(3/2).
 
+## √6, a closer candidate from the Koide paper
+
+This section was written after the tests. Zenodo became readable only then.
+
+*Koide Triangulation* (doi 10.5281/zenodo.22698838) lists √6 as the norm of the balanced Koide state. As a mass ratio it gives k = 7.0134 in ln m and 3.5067 in ln q², which is **0.18% from the recorded values**. Of all the ratios considered here it is the only one that close.
+
+* The paper itself says that the map is missing: nothing derives why this norm should act as a dilation of the mass. It calls the match hypothesis-generating. This study found no derivation either.
+* The paper is dated after the CMS frequency was published, and it offers eight such ratios. A random ratio between 1 and 6 lies this close to one of them in 1.3% of cases. But the best frequency of single CMS files runs from 6.56 to 7.41. At that precision the figure is 43%.
+* The published K\* rates contain no wave at this frequency: amplitude 0.012, p = 0.98.
+
+A frozen test at exactly k = 7.0134 on new data would be a fair test of this idea.
+
+## An earlier paper on the same decay
+
+*Curvature-Induced Log-Periodic Modulation of C9* (doi 10.5281/zenodo.19705254) fits k ≈ 9.2 in ln q² to digitised points of the angular observable P5′. That is a third frequency for one decay, next to 3.51 and 6.86. Its parameters are fitted, as the paper states. The K\* rates give p = 0.25 at k = 9.2.
+
 ## Changing geometry, collective spectra
 
 * An ellipse can be tuned to ψ(2S)/J/ψ. It then puts the next two states at 5.90 and 7.16 GeV; they are at 4.04 and 4.42. A quark potential with parameters published in 1980 gives 4.11 and 4.47. The same comparison fails for the Υ states.
@@ -96,12 +112,14 @@ It does arise from the operator, as the ratio of the lowest energies of a mode p
 | LHCb slope 1.228 | not distinguished from the search procedure |
 | NIST, fixed k = 4π/ln(3/2) = 30.99 | **failed**, p = 0.29 in the NIST study |
 | Operator applied to electron orbits | **failed** in the NIST study, 2 of 20 frozen checks |
-| GWTC k = 9.7 | **frozen** for GWTC-7, not touched |
+| CMS k and √6 | numerical match to 0.18%, map **not derived** |
+| GWTC k = 9.7 | fitted, then passed a prospective test on 67 GWTC-6 events (p = 0.0084, from the author's paper, not checked here); **frozen** for GWTC-7 |
 | One rule that gives k in every domain from its geometry | **conjecture**; no geometry has been specified for any of them |
 
 ## Limits
 
-* The manuscript *Scale–Winding Geometry of Physical Spectra* was not available in any repository, and Zenodo is not reachable from here. If it assigns other modes or another geometry to the muon pair, sections 2 and 3 of the derivation need to be redone.
+* The manuscript *Scale–Winding Geometry of Physical Spectra* could not be found. It is in none of the repositories, and Zenodo lists no record with that title. If it assigns other modes or another geometry to the muon pair, sections 2 and 3 of the derivation need to be redone.
+* Six other papers were read after the tests (bijection, rest energy, filament reduction, Koide triangulation, C9, GWTC). Apart from the C9 paper, whose map is phenomenological, none assigns a geometry to a muon pair.
 * The circle and "winding equals angular momentum" are assumptions of this study. Another choice gives other numbers.
 * Events, simulation and detector response were not available. Resolution and efficiency enter only through the published rates.
 * The Standard Model rates leave out the broad charmonium resonances.

@@ -12,6 +12,17 @@ import geometry as G
 import published as P
 
 
+def koide():
+    """The eight ratios of the Koide paper against the recorded CMS frequency."""
+    fam = np.log([1.5 ** .5, 2 ** .5, 1.5, 3 ** .5, 2, 6 ** .5, 3, 6])
+    u = np.linspace(0, np.log(6), 20001)
+    near = np.abs(u[:, None] - fam).min(1)
+    peaks = 2 * np.pi / np.array([6.56, 7.41])        # best k of single CMS files, lowest and highest
+    tol = dict(exact_distance=float(abs(2 * np.pi / G.K_CMS - np.log(6) / 2)), spread_of_files=float(-np.diff(peaks)[0] / 2))
+    return dict(k_mass=4 * np.pi / np.log(6), k_q2=2 * np.pi / np.log(6), ratio_range_of_files=np.exp(peaks).tolist(),
+                chance={k: float(np.mean(near < v)) for k, v in tol.items()}, tolerance=tol)
+
+
 def main():
     t, ix = P.theory()
     s = np.array(t["sm"])
@@ -57,8 +68,14 @@ def main():
     b, V, _ = P.fit(y, cov, np.c_[N, (N @ b) * w], keep)
     out_no_lhcb = [float(b[2]), float(np.sqrt(V[2, 2]))]
     print("archived wave, CMS and CDF only:", out_no_lhcb)
+    print(koide())
+    k_star = [n for n in P.SETS if P.SETS[n][2] == "K*"]
+    for name, k in dict(sqrt6=2 * np.pi / np.log(6), c9_paper=9.2).items():
+        out[f"all_bins | {name} | K*"] = dict(gain(k_star, k, every), k=k, percentile_of_all_k=float(
+            np.mean([gain(k_star, q, every)["gain"] < gain(k_star, k, every)["gain"] for q in ks[::3]])))
+        print(name, out[f"all_bins | {name} | K*"])
     pulls = {n: ((y[ix[n]] / np.median(y[ix[n]]) - 1) / np.sqrt(np.diag(cov))[ix[n]]).round(2).tolist() for n in others}
-    (P.HERE / "results/after.json").write_text(json.dumps(dict(fits=out, archived_wave_without_lhcb=out_no_lhcb, pulls=pulls), indent=1) + "\n")
+    (P.HERE / "results/after.json").write_text(json.dumps(dict(fits=out, sqrt6=koide(), archived_wave_without_lhcb=out_no_lhcb, pulls=pulls), indent=1) + "\n")
     for k, v in out.items():
         print(f"{k:62s} chi2 {v['chi2']:6.1f}/{v['dof']:2d} gain {v['gain']:6.1f} p {v['p']:.1e} A {v['amplitude']:.2f} phase {v['phase']:+.2f} pct {v['percentile_of_all_k']:.2f}")
     for n in others:
