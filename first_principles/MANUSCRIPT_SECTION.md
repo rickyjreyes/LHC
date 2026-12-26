@@ -1,0 +1,11 @@
+# Manuscript section: a test of geometric confinement in B → K\*μ⁺μ⁻
+
+**Observable map.** The dilepton invariant mass squared is the squared rest energy of the muon pair. With $E_0=\hbar c\sqrt\lambda$ it follows that $q^2\propto\lambda$ and $m_{\mu\mu}\propto\lambda^{1/2}$, so the scale–winding relation reads $k_{q^2}=2\pi n/|\ln(\lambda_2/\lambda_1)|$ and $k_m=2k_{q^2}$. The factor of two between the CMS and LHCb frequencies is therefore kinematic. The LHCb value $k=3.5129$ is the CMS value in the coordinate $\ln q^2$ and not a separate measurement.
+
+**Prediction.** We take a circular loop and identify winding with angular momentum about its axis. A muon pair from a single virtual photon or Z then couples only to $|m|\le1$. The operator $H_\gamma=-\partial_s^2+\frac23(\kappa^2+\tau^2)$ gives $\lambda_1/\lambda_0=5/2$, hence $k_{q^2}=6.857$ and $k_m=13.714$ for $n=1$. Regions that share a geometry up to scale have a relative slope of one.
+
+**Tests.** Predictions and criteria were fixed before published branching fractions were read. In the LHCb candidate spectrum the predicted frequency improves the fit by 0.36 units of deviance (p = 0.84). In four CMS files it exceeds noise but ranks below 59% of all frequencies. In 27 published bins of $d\mathcal B/dq^2$ from LHCb, CMS and CDF its gain is not significant (p = 0.71). The archived LHCb wave has an amplitude of 0.006 ± 0.061 in the same bins, where 0.18 was expected.
+
+**Regional slope.** The slope $a=1.2283$ between winding indices of the lower sideband and the signal window was reproduced. Simulated spectra without a wave, passed through the same search, give slopes with a central 68% range of 0.96 to 1.66 for a degree-6 background. The slope is therefore not evidence for a geometric ratio. The value $\sqrt{3/2}$ appears in the operator as a ratio of energies between polarisations, which is a different quantity.
+
+**Conclusion.** The recorded LHCb relations do not follow from the density-weighted rest-energy operator under the assignments above. The derived parts of the framework are the scale law and the coordinate map. A prediction for this channel would need a geometry and a coupling to the $b\to s\mu\mu$ amplitude that are fixed without reference to the spectrum.
