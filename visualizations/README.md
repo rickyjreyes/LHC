@@ -13,13 +13,38 @@ These figures show what the archived analyses in this repository and in [wct-cms
 |[![5](figures/fig5_lhcb_controls_and_failed_transfer.png)](figures/fig5_lhcb_controls_and_failed_transfer.png)|**5. LHCb controls.** Signal, sidebands, vetoes and the control that responds most|
 |[![6](figures/fig6_physical_origin_constraints.png)](figures/fig6_physical_origin_constraints.png)|**6. Physical origin.** Simulation, detector, and what an independent test must settle|
 
-Each figure is a PNG 3840 pixels wide, a PDF and an SVG in [figures/](figures). Text, axes and curves are vector in the PDF and SVG. The threads behind them are an embedded image.
+Each figure is a PNG 3840 pixels wide and a vector PDF in [figures/](figures). The separately archived SVG exports contain the same vector content and embedded light layer.
 
 * [CAPTIONS.md](CAPTIONS.md): scientific captions
 * [EVIDENCE.md](EVIDENCE.md): what is measured, conditional, a negative control, or hypothetical
 * [PROVENANCE.md](PROVENANCE.md): commits, checksums, equations, frozen parameters, statistical references
 * [CHECK.md](CHECK.md): regenerated numbers against archived ones
-* [derived/](derived): the plotted numbers as CSV
+* [Archived plotted CSV data](https://github.com/rickyjreyes/LHC/tree/d9e1ec42963b5de4991d773e3b2b38162fdc2906/visualizations/derived) and [SVG exports](https://github.com/rickyjreyes/LHC/tree/d9e1ec42963b5de4991d773e3b2b38162fdc2906/visualizations/figures): exact original files, also retained on [the artifact archive branch](https://github.com/rickyjreyes/LHC/tree/archive/lhc-pr14-generated-d9e1ec4).
+
+## Artifact retention
+
+The active tree keeps the PNG/PDF figures, all code, input locks, frozen predictions,
+validation results and scientific receipts. The 22 reproducible figure-export CSVs
+and six secondary SVG exports are stored unchanged on the archive branch and
+identified by original Git blob hashes in [artifact_archive.json](artifact_archive.json).
+The verification checks still compare with those exact originals.
+
+A normal full clone already contains the archive commit in its history if it retains
+the PR commits. For shallow clones or a squash merge, fetch the archive explicitly:
+
+```bash
+git fetch origin refs/heads/archive/lhc-pr14-generated-d9e1ec4
+```
+
+To restore all original exports locally without overwriting modified files:
+
+```bash
+python archive_artifacts.py
+```
+
+The regenerated CSV and SVG exports are ignored in this working tree to avoid
+accidental recommits. The historical checks and numerical acceptance criteria
+have not been changed.
 
 ## Regenerate
 

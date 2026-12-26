@@ -1,0 +1,147 @@
+{
+  "description": "Exact figure-export artifacts moved out of the active PR; all scientific inputs, predictions, validation results, and protocols remain in place.",
+  "source_commit": "d9e1ec42963b5de4991d773e3b2b38162fdc2906",
+  "archive_branch": "archive/lhc-pr14-generated-d9e1ec4",
+  "files": [
+    {
+      "path": "derived/fig1_background_freedom.csv",
+      "git_blob_sha1": "f87d3c77270c1758e06ddf9031c00be9eb766592",
+      "lines": 288
+    },
+    {
+      "path": "derived/fig1_cms_fold.csv",
+      "git_blob_sha1": "5a669d17a44d2866e6afb874f13d3edb14730353",
+      "lines": 73
+    },
+    {
+      "path": "derived/fig1_cms_residuals.csv",
+      "git_blob_sha1": "a5bf58632e18b81bed0a5ce34fbc62c5b9954fa6",
+      "lines": 1401
+    },
+    {
+      "path": "derived/fig1_halves.csv",
+      "git_blob_sha1": "e64aff1c249f60cad4c148fbb72f212fbc17689f",
+      "lines": 5
+    },
+    {
+      "path": "derived/fig1_lhcb_residuals.csv",
+      "git_blob_sha1": "a9003092856e1a9c7075baab3b4a72f5288005cd",
+      "lines": 649
+    },
+    {
+      "path": "derived/fig2_crests.csv",
+      "git_blob_sha1": "20f1de1253d0126d82eaa652a948de857e5d1d70",
+      "lines": 11
+    },
+    {
+      "path": "derived/fig2_fig5_turns.csv",
+      "git_blob_sha1": "08ce43d833fab58665f565b4051e3df8c861c787",
+      "lines": 9
+    },
+    {
+      "path": "derived/fig2_turns.csv",
+      "git_blob_sha1": "0ac1ffac19bdd8f27320a079beec53c1d6390fa9",
+      "lines": 10
+    },
+    {
+      "path": "derived/fig3_chain.csv",
+      "git_blob_sha1": "bcb15ede84e116811b5975248af848f9c97715c1",
+      "lines": 6
+    },
+    {
+      "path": "derived/fig3_h1_scan.csv",
+      "git_blob_sha1": "172fa37d55acd9ca88152d06f81fdb686f4aa4ce",
+      "lines": 1001
+    },
+    {
+      "path": "derived/fig3_lhcb_phase_by_degree.csv",
+      "git_blob_sha1": "3e639bb66172f6fed599487fda9cecce708861ad",
+      "lines": 6
+    },
+    {
+      "path": "derived/fig3_scans.csv",
+      "git_blob_sha1": "5799281050cd8c7f6aa273240a4d7b4ef94410c5",
+      "lines": 1001
+    },
+    {
+      "path": "derived/fig4_backgrounds.csv",
+      "git_blob_sha1": "45c2107d59baca8c58b24dcd1c39c3f9437e5380",
+      "lines": 53
+    },
+    {
+      "path": "derived/fig4_landscape.csv",
+      "git_blob_sha1": "b17594a7b85599c690ddf384eb02cdbe8ead9283",
+      "lines": 481
+    },
+    {
+      "path": "derived/fig4_projection.csv",
+      "git_blob_sha1": "1e28920dfbb0eb6ed2bcf5d11fde78cf95ed58ee",
+      "lines": 43
+    },
+    {
+      "path": "derived/fig4_trials.csv",
+      "git_blob_sha1": "97231cc813a3052b1e0e4d8e9879b87ac1e6fc3f",
+      "lines": 12001
+    },
+    {
+      "path": "derived/fig5_beads.csv",
+      "git_blob_sha1": "39c8ddaa84c8abe06a280344c7ced0dfc895a611",
+      "lines": 1081
+    },
+    {
+      "path": "derived/fig5_fits.csv",
+      "git_blob_sha1": "14ca313cf9b83742b8536d560eff587c76fac628",
+      "lines": 16
+    },
+    {
+      "path": "derived/fig5_tests.csv",
+      "git_blob_sha1": "8689b87a34a68097599ee7d2aaf1e095198c1c86",
+      "lines": 7
+    },
+    {
+      "path": "derived/fig6_crests_outside_range.csv",
+      "git_blob_sha1": "785d842aed16f219cb825224c8daf104e8da449b",
+      "lines": 3
+    },
+    {
+      "path": "derived/fig6_joint.csv",
+      "git_blob_sha1": "97c4939d3347c09e6a9f2173ba2a1d42fb567467",
+      "lines": 11
+    },
+    {
+      "path": "derived/fig6_mixture.csv",
+      "git_blob_sha1": "bbf1cf628b2dfe1387df2899a2a052f12e9895c9",
+      "lines": 40
+    },
+    {
+      "path": "figures/fig1_spectra_and_residuals.svg",
+      "git_blob_sha1": "8b4d836b23119e44d745485a961ebac3652c74bb",
+      "lines": 20321
+    },
+    {
+      "path": "figures/fig2_log_phase_geometry.svg",
+      "git_blob_sha1": "75efd328e0e4f48fae7794abb1ee9eb5bd7cb121",
+      "lines": 11099
+    },
+    {
+      "path": "figures/fig3_frozen_harmonic_validation.svg",
+      "git_blob_sha1": "37b7054494c87b75c0904e7fbd7c70f6a3b27be9",
+      "lines": 23447
+    },
+    {
+      "path": "figures/fig4_background_identifiability.svg",
+      "git_blob_sha1": "6961221a2774e07b60ae16b560e788db04ab245b",
+      "lines": 9243
+    },
+    {
+      "path": "figures/fig5_lhcb_controls_and_failed_transfer.svg",
+      "git_blob_sha1": "20d70a73c7a936dfe296729bb18bb5a1d38c7484",
+      "lines": 9282
+    },
+    {
+      "path": "figures/fig6_physical_origin_constraints.svg",
+      "git_blob_sha1": "2dc9f473bd87072ba1cacbade45987dd21e0e53d",
+      "lines": 10278
+    }
+  ]
+}

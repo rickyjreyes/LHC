@@ -7,6 +7,7 @@ python draw.py --verify draws the figures again and compares the pixels.
 import base64
 import csv
 import json
+import io
 import re
 import subprocess
 import sys
@@ -16,6 +17,7 @@ import numpy as np
 
 from atlas import inputs as I
 from atlas import science as S
+from archive_artifacts import read_artifact
 
 HERE = Path(__file__).parent
 ROWS = []
@@ -148,7 +150,7 @@ def detector():
 def pictures(stem, height):
     """The light layer must be the same JPEG in the SVG and the PDF, upright, on the full page."""
     import pikepdf
-    svg = re.search(r'data:image/jpeg;base64,([^"]+)"', Path(stem + ".svg").read_text())[1]
+    svg = re.search(r'data:image/jpeg;base64,([^"]+)"', read_artifact(Path(stem + ".svg").relative_to(HERE)).decode("utf-8"))[1]
     with pikepdf.open(stem + ".pdf") as pdf:
         images = [o.read_raw_bytes() for o in pdf.objects if isinstance(o, pikepdf.Stream) and o.get("/Subtype") == "/Image"]
         place = re.search(rb"([\d.-]+) 0 0 ([\d.-]+) [\d.-]+ [\d.-]+ cm\s+/\w+ Do", pdf.pages[0].Contents.read_bytes())
@@ -160,7 +162,7 @@ def package():
     g = "Published files"
     from derive import cell, tables
     for name, (head, rows) in tables().items():
-        with open(HERE / f"derived/{name}.csv") as f:
+        with io.StringIO(read_artifact(f"derived/{name}.csv").decode("utf-8")) as f:
             old = list(csv.reader(f))
         ok = old[0] == list(head) and len(old) - 1 == len(rows)
         for a, b in zip(old[1:], rows):
