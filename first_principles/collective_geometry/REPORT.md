@@ -14,17 +14,20 @@ circular loop and winding as angular momentum, and not to density-weighted rest 
 | Spin-0 source for the structure in B⁺ → K⁺μμ | **rejected**, p = 3 × 10⁻⁵ | frozen, held-out data |
 | Same resonances in rates not read before | **not supported**, p = 0.43, too little power | frozen, held-out data |
 | Quarkonium ratios from potentials of 1980 | **misses its pass mark**: 5 pairs in the band, 6 needed. Exchange p = 0.001 | frozen, known masses |
-| First mass ratio on one loop | below 2 for every loop tried, equal weights | numerical, not proven |
+| First mass ratio on one loop | below 2 for every loop tried, equal weights | numerical, not proven. Proved since: below √5 ≈ 2.236 |
 | √6 as a CMS mass ratio | the data cannot tell it from its neighbours | already opened data |
 
 ## The missing derivation
+
+**Correction.** This section describes the spectral operator of the manuscript taken alone. The theory's full energy functional does select a size and does have stable wound states. See [../confinement_dynamics/REPORT.md](../confinement_dynamics/REPORT.md), which also
+restates what is missing. No test result here changes.
 
 [DERIVATION.md](DERIVATION.md) goes through curvature, torsion, polarization, several modes and collective phase. Each can move the
 predicted frequency over a wide range, and none selects a value. The gap is this:
 
 > **a dynamical equation for the loop that contains a scale, for a field that carries spin 1.**
 
-The present action has no preferred size, so no loop is stable or singled out. Its external field is a real scalar, and a scalar cannot
+The operator alone has no preferred size, so by itself it makes no loop stable and singles none out. Its external field is a real scalar, and a scalar cannot
 couple to a virtual photon. The weights, widths, mode choice and polarization should follow once this is supplied. I introduced
 no assumption in its place.
 

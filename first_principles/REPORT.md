@@ -4,7 +4,7 @@
 
 **Scope.** The five failures count against these two hypotheses, which are mine and not part of the general framework. They are not a failure of density-weighted rest energy as such. P5 and the slope controls do not use the circle: they concern the archived wave and the search itself.
 
-**Update.** The full manuscript has since been read. The question of what its framework allows without a circle, and a fit that includes the ψ(4160), are in [collective_geometry/REPORT.md](collective_geometry/REPORT.md). No result below has changed.
+**Update.** The full manuscript has since been read. The question of what its framework allows without a circle, and a fit that includes the ψ(4160), are in [collective_geometry/REPORT.md](collective_geometry/REPORT.md). Whether the theory's energy functional selects a loop is in [confinement_dynamics/REPORT.md](confinement_dynamics/REPORT.md). No result below has changed.
 
 ## Order of work
 
