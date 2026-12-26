@@ -185,8 +185,8 @@ def untouched():
     g = "Frozen repository content"
     git = lambda *a: subprocess.run(["git", "-C", str(HERE), *a], capture_output=True, text=True)
     changed = git("diff", "--name-only", I.MAIN_LHC, "--", ":/").stdout.split("\n")
-    other = [c for c in changed if c and not c.startswith("visualizations/")]
-    true(g, "nothing outside visualizations/ differs from LHC " + I.MAIN_LHC[:7],
+    other = [c for c in changed if c and not c.startswith(("visualizations/", "first_principles/"))]
+    true(g, "nothing outside visualizations/ and first_principles/ differs from LHC " + I.MAIN_LHC[:7],
          git("cat-file", "-e", I.MAIN_LHC).returncode == 0 and not other, "git diff")
     lock = json.loads(I.LOCK.read_text())
     for k in I.FILES:

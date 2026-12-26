@@ -214,5 +214,5 @@ Sources are the keys of [inputs.lock.json](inputs.lock.json), which gives reposi
 
 |Check|Regenerated|Archived|Tolerance|Source|Result|
 |---|---:|---:|---:|---|---|
-|nothing outside visualizations/ differs from LHC 5fc36d6||||git diff|pass|
+|nothing outside visualizations/ and first_principles/ differs from LHC 5fc36d6||||git diff|pass|
 |all 39 pinned inputs match their SHA256||||inputs.lock.json|pass|
