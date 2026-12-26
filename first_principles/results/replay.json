@@ -1,0 +1,31 @@
+{
+ "20_koide_proof.py": {
+  "outputs_wct_well_proof/koide_geometry_proof_by_region.csv": {
+   "rows": 3,
+   "largest_relative_difference": 9.782124804147002e-15,
+   "largest_p_difference": 0.0
+  }
+ },
+ "21_cross_region_scaling_phase_test.py": {
+  "outputs_wct_cross_region_scaling/cross_region_top_pairs.csv": {
+   "rows": 100,
+   "largest_relative_difference": 8.178462247709906e-12,
+   "largest_p_difference": 0.0
+  }
+ },
+ "22_cross_regional_stability_test.py": {
+  "outputs_wct_cross_region_stability/stability_table.csv": {
+   "rows": 18,
+   "largest_relative_difference": 2.4730364983868637e-14,
+   "largest_p_difference": 0.0025000000000000577
+  }
+ },
+ "slope": [
+  1.2282873602374818,
+  1.2282873602374815
+ ],
+ "p_scale": [
+  0.00585997656009376,
+  0.00585997656009376
+ ]
+}

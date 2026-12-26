@@ -1,0 +1,1604 @@
+[
+ {
+  "group": "Frozen constants",
+  "check": "CMS frequency",
+  "got": 7.025825825825827,
+  "archived": 7.025825825825827,
+  "tolerance": 0,
+  "source": "g2_record",
+  "ok": true
+ },
+ {
+  "group": "Frozen constants",
+  "check": "CMS phase",
+  "got": -0.2313916852932179,
+  "archived": -0.2313916852932179,
+  "tolerance": 0,
+  "source": "g2_record",
+  "ok": true
+ },
+ {
+  "group": "Frozen constants",
+  "check": "historical G2 score",
+  "got": 126.2832399542,
+  "archived": 126.28323995422409,
+  "tolerance": 5e-11,
+  "source": "g2_record",
+  "ok": true
+ },
+ {
+  "group": "Frozen constants",
+  "check": "LHCb frequency is half the CMS one",
+  "got": 3.512912912912913,
+  "archived": 3.5129129129129133,
+  "tolerance": 1e-15,
+  "source": "algebra, q² = m²",
+  "ok": true
+ },
+ {
+  "group": "Frozen constants",
+  "check": "transferred LHCb phase",
+  "got": 0.1889538223,
+  "archived": 0.1889538223,
+  "tolerance": 0,
+  "source": "lhcb_locked",
+  "ok": true
+ },
+ {
+  "group": "Frozen constants",
+  "check": "CMS repeat ratio",
+  "got": 2.4456195192568746,
+  "archived": 2.4456195192568746,
+  "tolerance": 1e-12,
+  "source": "exp(2π/k)",
+  "ok": true
+ },
+ {
+  "group": "Frozen constants",
+  "check": "LHCb repeat ratio is the CMS one squared",
+  "got": 5.981054832970228,
+  "archived": 5.981054832970226,
+  "tolerance": 1e-12,
+  "source": "algebra",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H1: pairs drawn on the sheet, largest bin difference",
+  "got": 0.0,
+  "archived": 0.0,
+  "tolerance": 0,
+  "source": "H1_spectrum",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H1: score at the frozen frequency",
+  "got": 75.76117129878673,
+  "archived": 75.76117129878673,
+  "tolerance": 1e-08,
+  "source": "H1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H1: amplitude",
+  "got": 0.7542569184401249,
+  "archived": 0.754256918440125,
+  "tolerance": 1e-10,
+  "source": "H1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H1: phase",
+  "got": -0.188957363363227,
+  "archived": -0.18895736336322713,
+  "tolerance": 1e-10,
+  "source": "H1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H2: pairs drawn on the sheet, largest bin difference",
+  "got": 0.0,
+  "archived": 0.0,
+  "tolerance": 0,
+  "source": "H2_spectrum",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H2: score at the frozen frequency",
+  "got": 118.94119682705809,
+  "archived": 118.94119682705798,
+  "tolerance": 1e-08,
+  "source": "H2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H2: amplitude",
+  "got": 0.9368149217260274,
+  "archived": 0.9368149217260262,
+  "tolerance": 1e-10,
+  "source": "H2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H2: phase",
+  "got": -0.30600431407726997,
+  "archived": -0.30600431407727025,
+  "tolerance": 1e-10,
+  "source": "H2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G1: pairs drawn on the sheet, largest bin difference",
+  "got": 0.0,
+  "archived": 0.0,
+  "tolerance": 0,
+  "source": "G1_spectrum",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G1: score at the frozen frequency",
+  "got": 115.88074417238374,
+  "archived": 115.88074417238386,
+  "tolerance": 1e-08,
+  "source": "G1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G1: amplitude",
+  "got": 0.9348331978095671,
+  "archived": 0.9348331978095671,
+  "tolerance": 1e-10,
+  "source": "G1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G1: phase",
+  "got": -0.15680302742971458,
+  "archived": -0.1568030274297143,
+  "tolerance": 1e-10,
+  "source": "G1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2: pairs drawn on the sheet, largest bin difference",
+  "got": 0.0,
+  "archived": 0.0,
+  "tolerance": 0,
+  "source": "G2_spectrum",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2: score at the frozen frequency",
+  "got": 129.02100885901973,
+  "archived": 129.02100885901916,
+  "tolerance": 1e-08,
+  "source": "G2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2: amplitude",
+  "got": 0.990184467445838,
+  "archived": 0.990184467445838,
+  "tolerance": 1e-10,
+  "source": "G2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2: phase",
+  "got": -0.09371832069769255,
+  "archived": -0.09371832069769248,
+  "tolerance": 1e-10,
+  "source": "G2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H1 scan, largest difference over 1,000 frequencies",
+  "got": 2.3714363805993344e-13,
+  "archived": 0.0,
+  "tolerance": 1e-09,
+  "source": "h1_scan",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H1 scan, frequency of the maximum",
+  "got": 7.025825825825827,
+  "archived": 7.025825825825827,
+  "tolerance": 0,
+  "source": "h1_scan",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2 locked amplitude, audit rerun",
+  "got": 0.9708301026508951,
+  "archived": 0.970830102650895,
+  "tolerance": 1e-10,
+  "source": "g2_locked",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2 locked score, audit rerun",
+  "got": 126.27500073555149,
+  "archived": 126.27500073555109,
+  "tolerance": 1e-08,
+  "source": "g2_locked",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2 locked score, against the historical record",
+  "got": 126.27500073555149,
+  "archived": 126.2832399542,
+  "tolerance": 0.0083,
+  "source": "g2_record; known replay difference",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H1: frequency of its own best score",
+  "got": 7.025825825825827,
+  "archived": 7.025825825825827,
+  "tolerance": 0,
+  "source": "H1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H1: its own best score",
+  "got": 75.76117129878673,
+  "archived": 75.76117129878673,
+  "tolerance": 1e-08,
+  "source": "H1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H2: frequency of its own best score",
+  "got": 6.563963963963964,
+  "archived": 6.563963963963964,
+  "tolerance": 0,
+  "source": "H2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "H2: its own best score",
+  "got": 128.56042054541365,
+  "archived": 128.5604205454133,
+  "tolerance": 1e-08,
+  "source": "H2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G1: frequency of its own best score",
+  "got": 7.4107107107107115,
+  "archived": 7.4107107107107115,
+  "tolerance": 0,
+  "source": "G1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G1: its own best score",
+  "got": 144.1265874340619,
+  "archived": 144.12658743406166,
+  "tolerance": 1e-08,
+  "source": "G1_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2: frequency of its own best score",
+  "got": 7.333733733733734,
+  "archived": 7.333733733733734,
+  "tolerance": 0,
+  "source": "G2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "G2: its own best score",
+  "got": 155.39951045642476,
+  "archived": 155.3995104564243,
+  "tolerance": 1e-08,
+  "source": "G2_summary",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "threads in the four files",
+  "got": 139710.0,
+  "archived": 139710.0,
+  "tolerance": 0,
+  "source": "masses against spectra",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "folded halves add up to the retained pairs",
+  "got": 74966.0,
+  "archived": 74966.0,
+  "tolerance": 0,
+  "source": "spectra",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "retained pairs",
+  "got": 74966.0,
+  "archived": 74966.0,
+  "tolerance": 0,
+  "source": "spectra",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "folding keeps the expected total",
+  "got": 75274.76526469561,
+  "archived": 75274.7652646956,
+  "tolerance": 1e-06,
+  "source": "spectra",
+  "ok": true
+ },
+ {
+  "group": "CMS spectra and fits",
+  "check": "bin width in ln m",
+  "got": 0.011698127320634574,
+  "archived": 0.011698127320634572,
+  "tolerance": 1e-12,
+  "source": "G2_spectrum",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "D7: information left",
+  "got": 0.7282406131425623,
+  "archived": 0.7282406131425636,
+  "tolerance": 1e-08,
+  "source": "pr18_projection",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "D7: amplitude",
+  "got": 0.924822231260409,
+  "archived": 0.9248222312604127,
+  "tolerance": 1e-06,
+  "source": "pr18_projection",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "D7: standard error",
+  "got": 0.10123882512769046,
+  "archived": 0.1012388251276904,
+  "tolerance": 1e-06,
+  "source": "pr18_projection",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "D12: information left",
+  "got": 0.21664692363699037,
+  "archived": 0.2166469236370731,
+  "tolerance": 1e-08,
+  "source": "pr18_projection",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "D12: amplitude",
+  "got": -0.5383881316826159,
+  "archived": -0.5383881316821547,
+  "tolerance": 1e-06,
+  "source": "pr18_projection",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "D12: standard error",
+  "got": 0.1856129533481185,
+  "archived": 0.18561295334808312,
+  "tolerance": 1e-06,
+  "source": "pr18_projection",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "S16: information left",
+  "got": 0.008205234375352062,
+  "archived": 0.008205234375352059,
+  "tolerance": 1e-08,
+  "source": "pr18_projection",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "S16: amplitude",
+  "got": 1.9211560578141362,
+  "archived": 1.9211560578144247,
+  "tolerance": 1e-06,
+  "source": "pr18_projection",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "S16: standard error",
+  "got": 0.95375987777606,
+  "archived": 0.9537598777760604,
+  "tolerance": 1e-06,
+  "source": "pr18_projection",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "pseudo-spectra drawn",
+  "got": 12000.0,
+  "archived": 12000.0,
+  "tolerance": 0,
+  "source": "pr18_blind",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "cheb_d7, injected 0: mean amplitude of the evaluation half",
+  "got": -0.0020428002862049066,
+  "archived": -0.0020428002862111247,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "cheb_d7, injected 0.5: mean amplitude of the evaluation half",
+  "got": 0.434911000099076,
+  "archived": 0.43491100009908484,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "cheb_d7, injected 1: mean amplitude of the evaluation half",
+  "got": 0.8591633517293119,
+  "archived": 0.859163351729323,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "spline_s1, injected 0: mean amplitude of the evaluation half",
+  "got": 1.012065137808978,
+  "archived": 1.012065137808989,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "spline_s1, injected 0.5: mean amplitude of the evaluation half",
+  "got": 1.4109021533463402,
+  "archived": 1.410902153346374,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "spline_s1, injected 1: mean amplitude of the evaluation half",
+  "got": 1.84501764424588,
+  "archived": 1.8450176442457973,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "pois_poly12, injected 0: mean amplitude of the evaluation half",
+  "got": 1.041585146507004,
+  "archived": 1.0415851465068997,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "pois_poly12, injected 0.5: mean amplitude of the evaluation half",
+  "got": 1.4581530463762602,
+  "archived": 1.4581530463763792,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "pois_poly12, injected 1: mean amplitude of the evaluation half",
+  "got": 1.88739120007066,
+  "archived": 1.887391200070465,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "pspline_16_0.1, injected 0: mean amplitude of the evaluation half",
+  "got": 0.95295530134971,
+  "archived": 0.952955301349642,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "pspline_16_0.1, injected 0.5: mean amplitude of the evaluation half",
+  "got": 1.36764639553556,
+  "archived": 1.3676463955354645,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "pspline_16_0.1, injected 1: mean amplitude of the evaluation half",
+  "got": 1.7821168507050602,
+  "archived": 1.7821168507051002,
+  "tolerance": 1e-10,
+  "source": "pr18_recovery",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "cheb_d7: trials at or above the observed amplitude",
+  "got": 0.0,
+  "archived": 0.0,
+  "tolerance": 0,
+  "source": "pr18_tails",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "spline_s1: trials at or above the observed amplitude",
+  "got": 673.0,
+  "archived": 673.0,
+  "tolerance": 0,
+  "source": "pr18_tails",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "pois_poly12: trials at or above the observed amplitude",
+  "got": 811.0,
+  "archived": 811.0,
+  "tolerance": 0,
+  "source": "pr18_tails",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "pspline_16_0.1: trials at or above the observed amplitude",
+  "got": 393.0,
+  "archived": 393.0,
+  "tolerance": 0,
+  "source": "pr18_tails",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "background models drawn",
+  "got": 52.0,
+  "archived": 52.0,
+  "tolerance": 0,
+  "source": "cms_backgrounds",
+  "ok": true
+ },
+ {
+  "group": "Background identifiability",
+  "check": "degree-7 row equals the audit rerun",
+  "got": 126.27500073555149,
+  "archived": 126.27500073555109,
+  "tolerance": 0.001,
+  "source": "cms_backgrounds",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "retained q² bins",
+  "got": 216.0,
+  "archived": 216.0,
+  "tolerance": 0,
+  "source": "lhcb_bins",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "window: candidates",
+  "got": 14962.0,
+  "archived": 14962.0,
+  "tolerance": 0,
+  "source": "lhcb_bins",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "lower: candidates",
+  "got": 27660.0,
+  "archived": 27660.0,
+  "tolerance": 0,
+  "source": "lhcb_bins",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "upper: candidates",
+  "got": 24774.0,
+  "archived": 24774.0,
+  "tolerance": 0,
+  "source": "lhcb_bins",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, window: amplitude",
+  "got": 0.16232737876851308,
+  "archived": 0.16232737876851305,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, window: phase",
+  "got": -2.8570503600430732,
+  "archived": -2.8570503600430737,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, window: T",
+  "got": 130.88852244516602,
+  "archived": 130.88852244516602,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, lower: amplitude",
+  "got": 0.2692383001145932,
+  "archived": 0.2692383001145863,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, lower: phase",
+  "got": -2.6944180516831415,
+  "archived": -2.694418051683149,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, lower: T",
+  "got": 643.7501347653451,
+  "archived": 643.7501347653451,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, upper: amplitude",
+  "got": 0.10576889000862055,
+  "archived": 0.10576889002405217,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, upper: phase",
+  "got": 3.0197348468757133,
+  "archived": 3.0197348470884293,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, upper: T",
+  "got": 85.10874905160745,
+  "archived": 85.10874905157834,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, window_vs_pool: amplitude",
+  "got": 0.0005671928167627498,
+  "archived": 0.0005671928167628159,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, window_vs_pool: phase",
+  "got": 0.43339667558778866,
+  "archived": 0.4333966755877894,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, window_vs_pool: T",
+  "got": 0.0012615117302630097,
+  "archived": 0.0012615117302630097,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, lower_vs_upper: amplitude",
+  "got": 0.2446884473214293,
+  "archived": 0.24468844732142925,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, lower_vs_upper: phase",
+  "got": -2.4506397951091645,
+  "archived": -2.4506397951091645,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 4, lower_vs_upper: T",
+  "got": 252.47863839691854,
+  "archived": 252.4786383969331,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, window: amplitude",
+  "got": 0.18166269221099066,
+  "archived": 0.18166269221099068,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, window: phase",
+  "got": 2.007123879504929,
+  "archived": 2.0071238795049284,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, window: T",
+  "got": 116.95531120292435,
+  "archived": 116.95531120292435,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, lower: amplitude",
+  "got": 0.2795544364561918,
+  "archived": 0.2795544364561917,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, lower: phase",
+  "got": 2.1259140242982104,
+  "archived": 2.1259140242982104,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, lower: T",
+  "got": 518.7362801111303,
+  "archived": 518.7362801111303,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, upper: amplitude",
+  "got": 0.13563875893359364,
+  "archived": 0.1356387589335823,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, upper: phase",
+  "got": 1.812485709695232,
+  "archived": 1.812485709695932,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, upper: T",
+  "got": 93.75888866925379,
+  "archived": 93.75888866925379,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, window_vs_pool: amplitude",
+  "got": 0.027789523390207994,
+  "archived": 0.027789523390208015,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, window_vs_pool: phase",
+  "got": 1.2528586306930085,
+  "archived": 1.252858630693008,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, window_vs_pool: T",
+  "got": 1.414778123566066,
+  "archived": 1.414778123566066,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, lower_vs_upper: amplitude",
+  "got": 0.1920489402965661,
+  "archived": 0.19204894029656605,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, lower_vs_upper: phase",
+  "got": 2.2480026679285743,
+  "archived": 2.2480026679285743,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 6, lower_vs_upper: T",
+  "got": 116.79215005147853,
+  "archived": 116.79215005147853,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, window: amplitude",
+  "got": 0.08935441578158564,
+  "archived": 0.08935441578116354,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, window: phase",
+  "got": -0.18522541615210636,
+  "archived": -0.18522541611957755,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, window: T",
+  "got": 8.340926181976101,
+  "archived": 8.340926181976101,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, lower: amplitude",
+  "got": 0.11761644156529123,
+  "archived": 0.11761644156529157,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, lower: phase",
+  "got": 0.3715857583722955,
+  "archived": 0.37158575837229696,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, lower: T",
+  "got": 21.033528097061208,
+  "archived": 21.033528097061208,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, upper: amplitude",
+  "got": 0.18088937143101613,
+  "archived": 0.1808893714363863,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, upper: phase",
+  "got": 1.4346776357945275,
+  "archived": 1.4346776357747661,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, upper: T",
+  "got": 19.256811024039052,
+  "archived": 19.25681102400995,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, window_vs_pool: amplitude",
+  "got": 0.2757139965651054,
+  "archived": 0.2757139965651057,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, window_vs_pool: phase",
+  "got": -1.2220388831671232,
+  "archived": -1.2220388831671234,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, window_vs_pool: T",
+  "got": 28.653919720556587,
+  "archived": 28.653919720556587,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, lower_vs_upper: amplitude",
+  "got": 0.2961173244463641,
+  "archived": 0.2961173244463643,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, lower_vs_upper: phase",
+  "got": -1.0319093544273967,
+  "archived": -1.0319093544273967,
+  "tolerance": 1e-05,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "degree 8, lower_vs_upper: T",
+  "got": 34.54570899353712,
+  "archived": 34.54570899353712,
+  "tolerance": 0.0001,
+  "source": "pr13_diagnostics",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 pooled4: T",
+  "got": 0.0012615117302630097,
+  "archived": 0.0012615117302630097,
+  "tolerance": 0.0001,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 pooled4: p from its count of exceedances",
+  "got": 0.9993000699930007,
+  "archived": 0.9993000699930007,
+  "tolerance": 1e-12,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 pooled6: T",
+  "got": 1.414778123566066,
+  "archived": 1.414778123566066,
+  "tolerance": 0.0001,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 pooled6: p from its count of exceedances",
+  "got": 0.49255074492550743,
+  "archived": 0.49255074492550743,
+  "tolerance": 1e-12,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 pooled8: T",
+  "got": 28.653919720556587,
+  "archived": 28.653919720556587,
+  "tolerance": 0.0001,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 pooled8: p from its count of exceedances",
+  "got": 9.999000099990002e-05,
+  "archived": 9.999000099990002e-05,
+  "tolerance": 1e-12,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 low6: T",
+  "got": 60.38443495474348,
+  "archived": 60.38443495474348,
+  "tolerance": 0.0001,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 low6: p from its count of exceedances",
+  "got": 9.999000099990002e-05,
+  "archived": 9.999000099990002e-05,
+  "tolerance": 1e-12,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 high6: T",
+  "got": 9.50040140991041,
+  "archived": 9.50040140991041,
+  "tolerance": 0.0001,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 high6: p from its count of exceedances",
+  "got": 0.0096990300969903,
+  "archived": 0.0096990300969903,
+  "tolerance": 1e-12,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 control6: T",
+  "got": 116.79215005147853,
+  "archived": 116.79215005147853,
+  "tolerance": 0.0001,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "PR 12 control6: p from its count of exceedances",
+  "got": 9.999000099990002e-05,
+  "archived": 9.999000099990002e-05,
+  "tolerance": 1e-12,
+  "source": "pr12_results",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "tight: retained length in ln q²",
+  "got": 4.931918184811636,
+  "archived": 4.931918184811636,
+  "tolerance": 1e-09,
+  "source": "lhcb_veto",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "baseline_wide: retained length in ln q²",
+  "got": 4.780150335923678,
+  "archived": 4.780150335923678,
+  "tolerance": 1e-09,
+  "source": "lhcb_veto",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "wider: retained length in ln q²",
+  "got": 4.633862911538453,
+  "archived": 4.633862911538453,
+  "tolerance": 1e-09,
+  "source": "lhcb_veto",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "very_wide: retained length in ln q²",
+  "got": 4.48488402011359,
+  "archived": 4.48488402011359,
+  "tolerance": 1e-09,
+  "source": "lhcb_veto",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "shift_low: retained length in ln q²",
+  "got": 4.770941396838369,
+  "archived": 4.770941396838369,
+  "tolerance": 1e-09,
+  "source": "lhcb_veto",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "shift_high: retained length in ln q²",
+  "got": 4.7889989478095005,
+  "archived": 4.7889989478095005,
+  "tolerance": 1e-09,
+  "source": "lhcb_veto",
+  "ok": true
+ },
+ {
+  "group": "LHCb fits, controls and vetoes",
+  "check": "transfer with frequency, phase and sign fixed: amplitude",
+  "got": 0.0,
+  "archived": 0.0,
+  "tolerance": 0,
+  "source": "lhcb_locked",
+  "ok": true
+ },
+ {
+  "group": "Detector and origin",
+  "check": "joint CMS amplitude",
+  "got": 0.8969410313358024,
+  "archived": 0.897,
+  "tolerance": 0.0005,
+  "source": "pr19_joint",
+  "ok": true
+ },
+ {
+  "group": "Detector and origin",
+  "check": "its conditional error",
+  "got": 0.04233646903186459,
+  "archived": 0.042,
+  "tolerance": 0.0005,
+  "source": "pr19_joint",
+  "ok": true
+ },
+ {
+  "group": "Detector and origin",
+  "check": "smallest distortion that replaces the G2 wave",
+  "got": 0.0902487524859929,
+  "archived": 0.0902487524859929,
+  "tolerance": 1e-08,
+  "source": "pr19_bounds",
+  "ok": true
+ },
+ {
+  "group": "Detector and origin",
+  "check": "a free shared detector error leaves the wave unidentified",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "pr19_joint",
+  "ok": true
+ },
+ {
+  "group": "Detector and origin",
+  "check": "wave kept after simulated smearing (this package)",
+  "got": 0.9871203571777423,
+  "archived": 0.987,
+  "tolerance": 0.0005,
+  "source": "pr19_migration",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig1_cms_residuals.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig1_lhcb_residuals.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig1_background_freedom.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig1_cms_fold.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig1_halves.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig2_crests.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig2_fig5_turns.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig2_turns.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig3_scans.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig3_h1_scan.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig3_chain.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig3_lhcb_phase_by_degree.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig4_projection.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig4_landscape.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig4_backgrounds.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig4_trials.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig5_fits.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig5_beads.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig5_tests.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig6_joint.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig6_crests_outside_range.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "derived/fig6_mixture.csv regenerates",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig1_spectra_and_residuals.png is 3840 × 2856",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig1_spectra_and_residuals: SVG and PDF hold the same light layer, upright and full page",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig2_log_phase_geometry.png is 3840 × 3072",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig2_log_phase_geometry: SVG and PDF hold the same light layer, upright and full page",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig3_frozen_harmonic_validation.png is 3840 × 3288",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig3_frozen_harmonic_validation: SVG and PDF hold the same light layer, upright and full page",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig4_background_identifiability.png is 3840 × 3288",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig4_background_identifiability: SVG and PDF hold the same light layer, upright and full page",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig5_lhcb_controls_and_failed_transfer.png is 3840 × 3072",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig5_lhcb_controls_and_failed_transfer: SVG and PDF hold the same light layer, upright and full page",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig6_physical_origin_constraints.png is 3840 × 3444",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Published files",
+  "check": "fig6_physical_origin_constraints: SVG and PDF hold the same light layer, upright and full page",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "",
+  "ok": true
+ },
+ {
+  "group": "Frozen repository content",
+  "check": "nothing outside visualizations/ differs from LHC 5fc36d6",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "git diff",
+  "ok": true
+ },
+ {
+  "group": "Frozen repository content",
+  "check": "all 39 pinned inputs match their SHA256",
+  "got": null,
+  "archived": null,
+  "tolerance": null,
+  "source": "inputs.lock.json",
+  "ok": true
+ }
+]
