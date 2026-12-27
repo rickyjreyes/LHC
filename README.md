@@ -661,7 +661,17 @@ May 9, 2026
 
 ## License
 
-Creative Commons Attribution 4.0 International (CC BY 4.0).
+**All rights reserved.** You may run this repository for non-commercial scientific review,
+verification and replication, and publish what you find, including criticism. Any other use,
+including commercial use and redistribution, needs the author's written permission, and no patent
+licence is granted. The [LICENSE](LICENSE) has the full terms. It is a custom licence that legal
+counsel has not yet reviewed.
+
+LHCb and CERN Open Data material keeps its own terms. Third-party material and works published
+elsewhere keep their own licences.
+
+Versions from 12 May 2026 up to the introduction of this licence were published under CC BY 4.0.
+Rights already granted under it are not withdrawn.
 
 ---
 

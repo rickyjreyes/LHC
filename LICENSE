@@ -1,0 +1,64 @@
+Copyright © 2026 Richard J. Reyes. All rights reserved, except for the
+permissions expressly granted below.
+
+LIMITED PERMISSION FOR NON-COMMERCIAL SCIENTIFIC REVIEW
+
+This is a custom licence. It has not yet been reviewed by legal counsel.
+
+This repository is published so that its results can be examined. It is not
+open-source software. These terms cover only material whose copyright belongs
+to Richard J. Reyes.
+
+1. Permission. You may download this repository and run it, unmodified or with
+   changes needed only to make it run or to test its results, for the sole
+   purpose of non-commercial scientific review, verification or replication.
+   You may publish the following, if you credit Richard J. Reyes and link to
+   this repository:
+   (a) your findings, including critical ones;
+   (b) short extracts, and the numerical results, logs, tables and figures you
+       produce by running it;
+   (c) the settings, instructions and patches others need to reproduce your
+       findings. A patch may contain only your changes and the few unchanged
+       lines needed to apply them, not a substantial part of this repository.
+   Review is non-commercial if its purpose is to examine the results, and not to
+   develop or improve a product or service or to gain another commercial
+   advantage. It does not matter who employs the reviewer.
+
+2. Everything else needs the author's prior written permission, except where
+   you already have the right under section 4. This includes commercial use,
+   redistribution, publishing modified versions, and including this material in
+   other software, products, services or datasets.
+
+3. No patent or trademark licence. No licence under any patent, patent
+   application, trademark or trade secret is granted, expressly, by
+   implication, by estoppel or otherwise. All such rights, including the right
+   to license them commercially, are reserved. This is not a statement that any
+   patent or patent application exists.
+
+4. Material not covered. These terms do not restrict:
+   (a) LHCb data, simulation files and other material obtained from the CERN
+       Open Data portal, which keep the terms stated by their source;
+   (b) works the author has published elsewhere, or contributed to other
+       projects, under another licence, to the extent of that licence. Examples
+       are preprints on Zenodo under CC BY 4.0;
+   (c) third-party software and other third-party material, which keep their
+       own licences;
+   (d) rights you have under applicable law, such as fair use, or rights
+       granted to GitHub users by the GitHub Terms of Service;
+   (e) rights already granted to you in any earlier copy or publication. These
+       terms do not withdraw them. In particular, from commit
+       39454ebdda24de1a99418b4cc566460155d51c80 (12 May 2026) up to and
+       including commit 5fc36d638e0ba1b03e236d6a11547b29966bbe8b, this
+       repository's README stated the licence "Creative Commons Attribution 4.0
+       International (CC BY 4.0)". Rights granted by that licence for those
+       versions continue on its terms;
+   (f) facts, ideas, mathematical results and scientific methods, which
+       copyright does not protect.
+
+5. No warranty. This material is provided "as is", without warranty of any
+   kind, express or implied. To the extent the law allows, the author is not
+   liable for any claim or damages arising from it or its use.
+
+6. Permission under section 1 ends automatically if you breach these terms.
+   This does not affect section 4, or anything you had already published in
+   line with section 1.
