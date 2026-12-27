@@ -12,9 +12,17 @@ to Richard J. Reyes.
 1. Permission. You may download this repository and run it, unmodified or with
    changes needed only to make it run or to test its results, for the sole
    purpose of non-commercial scientific review, verification or replication.
-   You may publish your findings, including critical ones, and quote short
-   extracts and numerical results in them with attribution to the author and a
-   link to this repository.
+   You may publish the following, if you credit Richard J. Reyes and link to
+   this repository:
+   (a) your findings, including critical ones;
+   (b) short extracts, and the numerical results, logs, tables and figures you
+       produce by running it;
+   (c) the settings, instructions and patches others need to reproduce your
+       findings. A patch may contain only your changes and the few unchanged
+       lines needed to apply them, not a substantial part of this repository.
+   Review is non-commercial if its purpose is to examine the results, and not to
+   develop or improve a product or service or to gain another commercial
+   advantage. It does not matter who employs the reviewer.
 
 2. Everything else needs the author's prior written permission, except where
    you already have the right under section 4. This includes commercial use,
@@ -30,8 +38,9 @@ to Richard J. Reyes.
 4. Material not covered. These terms do not restrict:
    (a) LHCb data, simulation files and other material obtained from the CERN
        Open Data portal, which keep the terms stated by their source;
-   (b) works the author has published elsewhere under their own licences, such
-       as preprints on Zenodo under CC BY 4.0, to the extent of those licences;
+   (b) works the author has published elsewhere, or contributed to other
+       projects, under another licence, to the extent of that licence. Examples
+       are preprints on Zenodo under CC BY 4.0;
    (c) third-party software and other third-party material, which keep their
        own licences;
    (d) rights you have under applicable law, such as fair use, or rights
@@ -51,3 +60,5 @@ to Richard J. Reyes.
    liable for any claim or damages arising from it or its use.
 
 6. Permission under section 1 ends automatically if you breach these terms.
+   This does not affect section 4, or anything you had already published in
+   line with section 1.
