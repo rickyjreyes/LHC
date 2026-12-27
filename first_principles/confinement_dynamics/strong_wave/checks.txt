@@ -1,0 +1,8 @@
+max errors plane, grid, integrator, perturbed drift 1.5645230288195685e-11 4.440892098500626e-16 3.00511417017846e-11 1.6131540547803525e-13
+ring max grid relative difference 0.00043791133192305765
+envelope 0.01 0.00498756211208895 0.005 0.002493781056059907
+envelope 0.04 0.01980390271855703 0.02 0.009901951359275074
+inherited sector blocks 17 0 104 51
+inherited sector blocks 17 1 106 52
+inherited sector blocks 23 0 138 68
+inherited sector blocks 23 1 138 68
