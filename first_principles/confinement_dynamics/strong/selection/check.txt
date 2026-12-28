@@ -1,0 +1,14 @@
+9 symbolic checks passed
+periods 1 nodes 24 max projected error 2.5e-09
+periods 1 nodes 48 max projected error 2.5e-09
+periods 2 nodes 48 max projected error 2.41e-10
+periods 2 nodes 96 max projected error 2.4e-10
+periods 4 nodes 96 max projected error 5.43e-11
+periods 4 nodes 192 max projected error 5.44e-11
+kick 0.001 step 0.1 wave 1.612450421 growth 0.385784181 phase drift 3.3e-16
+kick 0.001 step 0.05 wave 1.612450421 growth 0.385784181 phase drift 5.5e-16
+kick 0.0001 step 0.1 wave 1.612451538 growth 0.387146817 phase drift 4.6e-16
+kick 0.0001 step 0.05 wave 1.612451538 growth 0.387146817 phase drift 6.8e-16
+kick 1e-05 step 0.1 wave 1.612451550 growth 0.387283182 phase drift 1.4e-15
+kick 1e-05 step 0.05 wave 1.612451550 growth 0.387283182 phase drift 6e-16
+directed phase pencil residual minus 2.82e-12 plus 63.7
