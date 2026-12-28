@@ -1,0 +1,5 @@
+'WCT.Strong.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WCT.Strong.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WCT.Strong.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WCT.Strong.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WCT.Strong.bending' depends on axioms: [propext, Classical.choice, Quot.sound]

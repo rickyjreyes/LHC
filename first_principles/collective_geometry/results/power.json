@@ -1,0 +1,28 @@
+{
+ "V1 bump, truth vector": {
+  "reject_scalar": 0.979,
+  "reject_vector": 0.013,
+  "error": 0.22384217516621158
+ },
+ "V1 bump, truth scalar": {
+  "reject_scalar": 0.01,
+  "reject_vector": 0.985,
+  "error": 0.22384217516621158
+ },
+ "V1 wave, truth vector": {
+  "reject_scalar": 1.0,
+  "reject_vector": 0.007,
+  "error": 0.10537515037199169
+ },
+ "V1 wave, truth scalar": {
+  "reject_scalar": 0.016,
+  "reject_vector": 1.0,
+  "error": 0.10537515037199169
+ },
+ "V2 truth smooth": {
+  "p_below_0p05": 0.06
+ },
+ "V2 truth resonances": {
+  "p_below_0p05": 0.74
+ }
+}

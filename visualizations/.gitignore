@@ -1,0 +1,6 @@
+.cache/
+__pycache__/
+
+# Regenerable figure exports; byte-exact originals are in artifact_archive.json.
+/derived/*.csv
+/figures/*.svg
