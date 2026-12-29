@@ -231,8 +231,8 @@ def four():
     p.text(x, y - .42, f"One full turn between the two energies", 12.5, INK, "semibold", "center")
     p.text(x, y - .68, f"Ratio {gb / ga:.4f}, frequency 2π / ln ratio = {k:.2f}", 12, MUTED, ha="center")
     hx, hy = p.at("a_hot")
-    p.note(.62, p.at("a_top")[1] + 1.35, "Orange: strongest bending", "Curvature and torsion √(κ² + τ²)\npeak here and repel the wave", "#ffa45c", 12.5)
-    p.note(13.1, p.at("b_top")[1] + 1.35, "Glow: the lowest wave", "Thick where the curve\nis gentle, thin at the bends", "#e3c08c", 12.5)
+    p.note(.62, p.at("a_top")[1] + 1.35, "Orange: strongest twist", "Torsion τ peaks where the curve is\nstraightest, and pushes the wave away", "#ffa45c", 12.5)
+    p.note(13.1, p.at("b_top")[1] + 1.35, "Glow: the lowest wave", "Thick on the untwisted\nbends, thin at the twists", "#e3c08c", 12.5)
     for w, (s, e) in enumerate((("Size 1", "energy × 1"), ("Size ½", "energy × 2"), ("Size ¼", "energy × 4"))):
         x, y = p.at(f"size{w}")
         if w:

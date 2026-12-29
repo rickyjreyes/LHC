@@ -15,6 +15,7 @@ These figures show what the archived analyses in this repository and in [wct-cms
 
 Each figure is a PNG 3840 pixels wide and a vector PDF in [figures/](figures). The separately archived SVG exports contain the same vector content and embedded light layer.
 
+* [cross_domain/](cross_domain/README.md): six further figures across CMS, LHCb, Fe II and black-hole mergers
 * [CAPTIONS.md](CAPTIONS.md): scientific captions
 * [EVIDENCE.md](EVIDENCE.md): what is measured, conditional, a negative control, or hypothetical
 * [PROVENANCE.md](PROVENANCE.md): commits, checksums, equations, frozen parameters, statistical references

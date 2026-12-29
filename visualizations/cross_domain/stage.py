@@ -211,7 +211,7 @@ class Stage:
         s = self.s
         s.render.engine = "CYCLES"
         s.cycles.device, s.cycles.samples = "CPU", samples
-        s.cycles.use_adaptive_sampling, s.cycles.adaptive_threshold = True, .02
+        s.cycles.use_adaptive_sampling, s.cycles.adaptive_threshold = True, .04
         s.cycles.use_denoising, s.cycles.denoiser = True, "OPENIMAGEDENOISE"
         s.cycles.max_bounces, s.cycles.transmission_bounces, s.cycles.transparent_max_bounces = 8, 8, 24
         s.cycles.caustics_reflective = s.cycles.caustics_refractive = False

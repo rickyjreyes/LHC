@@ -19,7 +19,7 @@ Six rendered figures on the log-periodic structure reported in CMS muon pairs, L
 |[![5](figures/fig5_nulls.png)](figures/fig5_nulls.png)|**5. Alternative nulls.** The observed score as one plane through 13 distributions made without a wave|
 |[![6](figures/fig6_one_law.png)](figures/fig6_one_law.png)|**6. One law.** The surface k = 2πn / ln R, the measured frequencies as level lines, and the candidate ratios as rings|
 
-Each figure is a PNG 3840 pixels wide and a PDF with vector type over the rendered image.
+Each figure is a PNG 3840 pixels wide and a PDF with vector type over the rendered image. The scene in figure 4 was rendered at 3840 pixels, the other five at 3072 and enlarged.
 
 ## What is established, observed and open
 
@@ -40,7 +40,7 @@ Passing a mathematical check says nothing about whether the physical assignment 
 
 **3.** Shell growth per turn is exp(2π/k), and neighbouring turns touch. Ribs are observed / expected − 1, stretched for each shell to its own 95th percentile. The merger ribs are also down-weighted where few events are expected, so the shells cannot be compared in rib size. LHCb is drawn at k = 3.513 in ln q², which is the CMS frequency restated for a squared mass, not a frequency found in LHCb.
 
-**4.** Tube colour is √(κ² + τ²). The glow has radius rising linearly with the squared lowest mode. Bars are Frenet normals. The central coil is one cycle of k ln E between the two energies. It is an illustration of the formula, not a third curve in the theory.
+**4.** Tube colour is √(κ² + τ²). The orange peaks are torsion (τ up to 16.0 and 9.8, with κ at its smallest). The glow has radius rising linearly with the squared lowest mode. Bars are Frenet normals. The central coil is one cycle of k ln E between the two energies. It is an illustration of the formula, not a third curve in the theory.
 
 **5.** The horizontal axis is the wave score divided by the observed one, cut off below −2 and above 2. Heights are scaled to each curtain's peak. The two LHCb curtains (20,000 toys each) were made for this figure. The three "structured" merger curtains were resampled with 100,000 catalogs, giving 3.3%, 0.30% and 0.31%. The figure prints the archived values, 3.2%, 0.30% and 0.44%, from 10,000 catalogs. For Fe II, the clustered model is the one that passes all 33 adequacy checks. The smooth one passes 5 of 33.
 
@@ -64,7 +64,7 @@ The exact PDF of *Scale–Winding Geometry of Physical Spectra* is not in the fo
 ```bash
 export CROSS_CMS=/path/to/wct-cms CROSS_NIST=/path/to/nist CROSS_GWTC=/path/to/gwtc
 python3 data.py                       # numbers, about 10 s
-for i in 1 2 3 4 5 6; do blender-python scenes.py $i 1 64; done
+for i in 1 2 3 4 5 6; do blender-python scenes.py $i .8 64; done   # figure 4 at scale 1; 5–20 min each on 4 cores
 python3 compose.py                    # type and panels
 ```
 
