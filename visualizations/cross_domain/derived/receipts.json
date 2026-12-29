@@ -1,0 +1,277 @@
+{
+ "commits": {
+  "lhc": "9f73d273e91c8fca0d9b1fb3e554bddb027982d7",
+  "cms": "5853cfc778185368e87414f2a682af89ee0d9fda",
+  "cms18": "43397710bcc4bdda034d08c40dbbd8f7dde46eaf",
+  "nist": "502e3ea29d0d52e343e840cdbadf97958c2d8a4f",
+  "gwtc": "9b6581ee5ddc3674f77bfa692941c5b0159ec586"
+ },
+ "checks": [
+  {
+   "quantity": "CMS H00 z at the frozen frequency and phase",
+   "computed": 12.134599708386354,
+   "archived": 12.134599708386354,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS H01 z at the frozen frequency and phase",
+   "computed": 8.62543113196371,
+   "archived": 8.625431131963722,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS H02 z at the frozen frequency and phase",
+   "computed": 10.294867976787172,
+   "archived": 10.294867976787254,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS H03 z at the frozen frequency and phase",
+   "computed": 10.683584169635875,
+   "archived": 10.683584169635935,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS H04 z at the frozen frequency and phase",
+   "computed": 10.98919906754534,
+   "archived": 10.989199067545409,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS H05 z at the frozen frequency and phase",
+   "computed": 11.119701171094913,
+   "archived": 11.11970117109484,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS G00 z at the frozen frequency and phase",
+   "computed": 12.020346259329402,
+   "archived": 12.020346259329296,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS G01 z at the frozen frequency and phase",
+   "computed": 10.083764184294326,
+   "archived": 10.083764184294457,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS G02 z at the frozen frequency and phase",
+   "computed": 11.531080197021156,
+   "archived": 11.531080197021202,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS G03 z at the frozen frequency and phase",
+   "computed": 9.57527317275063,
+   "archived": 9.575273172750562,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS G04 z at the frozen frequency and phase",
+   "computed": 9.910232312513287,
+   "archived": 9.910232312513232,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS G05 z at the frozen frequency and phase",
+   "computed": 10.113948160340314,
+   "archived": 10.113948160340332,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "LHCb+CMS other channels, chi2 of the smooth prediction",
+   "computed": 128.54599729814475,
+   "archived": 128.54599729814475,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "LHCb+CMS other channels, gain of the wave",
+   "computed": 20.346450696963743,
+   "archived": 20.346450696963743,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "chi2 with the published resonances",
+   "computed": 58.53813976149971,
+   "archived": 58.53813976149971,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "gain of the wave with the resonances",
+   "computed": 3.2411380549307367,
+   "archived": 3.2411380549307367,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "one-sided sigma of the recorded p = 4e-5",
+   "computed": 3.9444000841594518,
+   "archived": 3.94,
+   "tolerance": 0.01,
+   "agrees": true
+  },
+  {
+   "quantity": "Fe II lines",
+   "computed": 9447.0,
+   "archived": 9447.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "GWTC-6 statistic of the frozen wave, 67 events",
+   "computed": 5.501922928433937,
+   "archived": 5.501922928,
+   "tolerance": 1e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "GWTC events in the frozen inputs",
+   "computed": 344.0,
+   "archived": 344.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "LHCb signal-window candidates in retained bins",
+   "computed": 14962.0,
+   "archived": 14962.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "(2,3) knot lowest gap",
+   "computed": 2.3657363868738055,
+   "archived": 2.365736,
+   "tolerance": 2e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "(3,4) knot lowest gap",
+   "computed": 3.0425009653231863,
+   "archived": 3.042501,
+   "tolerance": 2e-06,
+   "agrees": true
+  },
+  {
+   "quantity": "one-cycle frequency of the pair",
+   "computed": 24.97385546014353,
+   "archived": 24.973855,
+   "tolerance": 2e-05,
+   "agrees": true
+  },
+  {
+   "quantity": "Fe II poisson trials",
+   "computed": 20000000.0,
+   "archived": 20000000.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "Fe II poisson exceedances",
+   "computed": 0.0,
+   "archived": 0.0,
+   "tolerance": 60,
+   "agrees": true
+  },
+  {
+   "quantity": "Fe II completeness trials",
+   "computed": 100000.0,
+   "archived": 100000.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "Fe II completeness exceedances",
+   "computed": 488.0,
+   "archived": 489.0,
+   "tolerance": 60,
+   "agrees": true
+  },
+  {
+   "quantity": "Fe II cox trials",
+   "computed": 1000000.0,
+   "archived": 1000000.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "Fe II cox exceedances",
+   "computed": 55526.0,
+   "archived": 55537.0,
+   "tolerance": 60,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS G2 cheb_d7 exceedances",
+   "computed": 0.0,
+   "archived": 0.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS G2 spline_s1 exceedances",
+   "computed": 673.0,
+   "archived": 673.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS G2 pois_poly12 exceedances",
+   "computed": 811.0,
+   "archived": 811.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "CMS G2 pspline_16_0.1 exceedances",
+   "computed": 393.0,
+   "archived": 393.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "GWTC-6 frozen-KDE exceedances",
+   "computed": 83.0,
+   "archived": 83.0,
+   "tolerance": 0,
+   "agrees": true
+  },
+  {
+   "quantity": "GWTC-6 structured null gamma 0.0, rate",
+   "computed": 0.03314,
+   "archived": 0.0315,
+   "tolerance": 0.007099295739719539,
+   "agrees": true
+  },
+  {
+   "quantity": "GWTC-6 structured null gamma 1.5, rate",
+   "computed": 0.00301,
+   "archived": 0.0029,
+   "tolerance": 0.0021540659228538013,
+   "agrees": true
+  },
+  {
+   "quantity": "GWTC-6 structured null gamma 2.5, rate",
+   "computed": 0.00306,
+   "archived": 0.0043,
+   "tolerance": 0.0026229754097208003,
+   "agrees": true
+  }
+ ]
+}
