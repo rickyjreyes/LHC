@@ -1,0 +1,142 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,graphicx,booktabs,geometry,microtype}
+\usepackage[hidelinks]{hyperref}
+\geometry{margin=25mm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{result}{Result}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\Lap}{\Delta}
+\title{Time law, Lorentz symmetry and observable spectra\\ in Wave Confinement Theory}
+\author{Richard J. Reyes}
+\date{Draft, 31 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The closure functional of Wave Confinement Theory (WCT) confines waves without an added potential. We ask whether it leads to relativistic particles and to a measurable collider signal. (i)~The functional does not select a time law. Symmetry under charge conjugation fixes the second order in time, but two functions of the density remain free. (ii)~A vacuum that prefers a finite wavelength, states of positive norm, and Lorentz invariance exclude each other. This explains why the inertia of a ring depends on direction. In the covariant action the inertia equals the rest energy, but the vacuum is unstable. A stable completion with finite signal speed exists in a medium. (iii)~A confined neutral state binds infinitely many excitations below the threshold of free waves. In a large-$l$ expansion their distances to the threshold form a geometric series. Its ratio is fixed by the vacuum alone, $\tanh\eta=\omega_{\min}/\omega(0)$. The formula agrees with the field equations within $0.1\%$ for three states. (iv)~The vibrations of one ring are not periodic in $\ln m$, and one photon cannot excite a single bending mode. No length, charge or production rate follows from the theory. We therefore report no collider significance and state what five standard deviations would require.
+\end{abstract}
+
+\section{Functional}
+In units of length $k_s^{-1}$, $k_s^2=a_2/2a_4$, and amplitude $\delta_r$, the energy is
+\begin{equation}\label{F}
+F[\psi]=\int\Big[c(\rho)|\Lap\psi|^2-2|\nabla\psi|^2+\tfrac b2\rho^2\Big]\dd^3x,\qquad c(\rho)=1+\frac{A}{1+\rho},\quad \rho=|\psi|^2 .
+\end{equation}
+With $h=m_0^2$ and $q=k^2$ the stiffness of a weak wave is
+\begin{equation}\label{D}
+D(q)=h-2q+(1+A)q^2,
+\end{equation}
+with its minimum at $q_0=1/(1+A)$. Waves are confined when $b<2A/(1+A)^2$. Numbers below use $A=4$, $b=0.1$ as an example.
+
+\section{Time law}
+Two laws occur in the literature of the theory: $i\psi_t=\delta F/\delta\psi^*$ and $\psi_{tt}=-\delta F/\delta\psi^*-h\psi$. With $\psi=e^{-i\Omega t}u$ one has $|\psi_t|^2=|u_t|^2-2\Omega\im(u^*u_t)+\Omega^2\rho$, so the first is the slow limit of the second when $|u_t|\ll\Omega|u|$. For a ring at rest $\Omega=0$, and no such limit exists.
+
+Let $j=\im(\psi^*\psi_t)$. The most general local kinetic density with at most two time derivatives, no further gradients and phase invariance is
+\begin{equation}
+T=Z(\rho)|\psi_t|^2+Y(\rho)\rho_t^2+X(\rho)\rho_t\,j+\eta(\rho)\,j .
+\end{equation}
+
+\begin{theorem}
+$F$ is invariant under $\psi\to\psi^*$. If the action is invariant too, then $X=0$, $\eta$ drops out, and the law is of second order. Every $Z>0$, $Y\ge0$ with $Z(0)=1$ then has the same weak-wave law, the same resting states with the same energies, and the same energetic stability.
+\end{theorem}
+\begin{proof}
+$\rho$ and $\rho_t$ are even and $j$ is odd under conjugation, so terms with one factor $j$ vanish. Resting states are stationary points of $F+hM$, $M=\int\rho$, which contains neither $Z$ nor $Y$. For weak waves $Z$ enters through $Z(0)$, and $Y\rho_t^2$ is of fourth order.
+\end{proof}
+Vibration frequencies do depend on $Z$ and $Y$. The time law is thus underdetermined. One dynamical measurement at finite density, or an exact symmetry that ties time to space, is needed.
+
+\section{Lorentz symmetry}
+\begin{theorem}
+Consider a Poincar\'e-invariant vacuum, states of positive norm and energy, and a scalar field with static response $G(q)=\int\dd\sigma(\mu^2)/(q+\mu^2)$, $\sigma\ge0$. Then $1/G$ is increasing and concave. The stiffness \eqref{D} is decreasing for $q<q_0$ and convex. No such theory has it.
+\end{theorem}
+\begin{proof}
+$G$ is a positive sum of decreasing functions. The Cauchy--Schwarz inequality gives $GG''\ge2G'^2$, hence $(1/G)''\le0$. But $D'(q)=2(1+A)q-2<0$ below $q_0$ and $D''>0$.
+\end{proof}
+In an action the same obstruction appears as negative inertia: replacing $q$ by $q-\omega^2$ gives the term $\omega^2D'(q)$. The theorem does not exclude relativistic lumps in general. It excludes the WCT mechanism, which rests on a finite preferred wavelength.
+
+\begin{theorem}
+Let $\mathcal L=-c(\rho)|\Box\psi|^2+2(|\nabla\psi|^2-|\psi_t|^2)-\tfrac b2\rho^2-h\rho$. Every neutral resting state of \eqref{F} solves its equations. Boosted, it has energy $\gamma H$ with $H=F+hM$, and its inertia is $H$ in all directions.
+\end{theorem}
+\begin{proof}
+Static fields satisfy the same equations and $\int\mathcal L=-H$. Lorentz invariance gives the action $-H\int\sqrt{1-v^2}\,\dd t$. Directly, the action of $u(x-vt)$ is $-H+v_iv_j(2D_{ij}-2G_{ij})$ with $D_{ij}=\re\int c\,\Lap u^*\partial_i\partial_ju$ and $G_{ij}=\re\int\partial_iu^*\partial_ju$. Stationarity under $x\to(1+\epsilon)x$ gives $H\delta_{ij}=4(D_{ij}-G_{ij})$.
+\end{proof}
+For rings with 9, 12, 16 and 20 turns the numerical covariant inertia equals $H$ within $10^{-4}$. With the plain second-order law the inertia in the plane is $2.39$ to $2.68$ times that along the axis. The anisotropy is therefore a property of the preferred frame in the kinetic term (Fig.~\ref{fig:rel}). The covariant vacuum itself has $\omega^2=q-q_0(1\pm is)$, $s^2=(1+A)h-1$, and is unstable.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{figures/fig2_relativity.pdf}
+\caption{Left: stiffness of the WCT vacuum and an example of one allowed by Lorentz invariance. Centre: inertia of a ring of nine turns by direction. Right: spread of a pulse of bounded extent under the original law and under the completion of Eq.~\eqref{E}.}\label{fig:rel}
+\end{figure}
+
+\paragraph{Completion with finite signal speed.} Let a second field $w$ follow $\nabla\psi$:
+\begin{equation}\label{E}
+E_\alpha=\int\Big[-2|\nabla\psi|^2+(2+\alpha)|w-\nabla\psi|^2+c(\rho)|\nabla\!\cdot w|^2+\tfrac b2\rho^2\Big],\qquad T=|\psi_t|^2+\kappa|w_t|^2 .
+\end{equation}
+Minimizing over $w$ gives $-2|\nabla\psi|^2+\langle\Lap\psi,(1/c-\varepsilon\Lap)^{-1}\Lap\psi\rangle+\tfrac b2\rho^2$ with $\varepsilon=1/(2+\alpha)$, which increases to $F$ as $\alpha\to\infty$. With $t=1/(1+2\alpha)$ the energy obeys $E_\alpha\ge\int[\tfrac b2\rho^2-(1+t)^2\rho/c(\rho)]$. All signals travel at $\sqrt\alpha$ or slower when $\kappa\ge(1+A)/\alpha$. Rings of nine turns stay confined at $\varepsilon=0.01$, $0.02$, $0.05$, with inertia ratios between $2.46$ and $2.75$. The completion needs a medium, as in theories with spontaneously broken boosts~\cite{AN}, and its rings are not relativistic particles.
+
+\section{Excitations below threshold}
+Free waves start at $\omega_{\min}^2=h-1/(1+A)$ on the sphere $|k|=k_0=\sqrt{q_0}$. Kinetic energies of this kind are known to bind infinitely many states~\cite{HS}. For WCT the spacing follows in closed form.
+
+\begin{result}[large-$l$ expansion]
+Let $U$ be a neutral confined state with $b<2A/(1+A)^2$. In each partial wave $l$ excitations are bound at $\omega_l^2=\omega_{\min}^2-\delta_l$, and
+\begin{equation}\label{eta}
+\frac{\delta_l}{\delta_{l+1}}\to e^{2\eta}\Big(1+\frac1l\Big)^3,\qquad \cosh^2\eta=(1+A)h,\qquad\text{equivalently}\quad\tanh\eta=\frac{\omega_{\min}}{\omega(0)} .
+\end{equation}
+\end{result}
+\noindent\textit{Derivation.} Near the shell the vacuum operator is $\omega_{\min}^2+4(k-k_0)^2$. The resolvent in the partial wave $l$ is $\pi/(2\sqrt{\delta})\,|f_l\rangle\langle f_l|$ plus a regular part, $f_l=k_0\sqrt{2/\pi}\,j_l(k_0r)$. Hence $\sqrt{\delta_l}=-\tfrac\pi2\langle f_l,W(1+G'W)^{-1}f_l\rangle$, with $W$ the localized part of the second variation. At large $l$ only its tail $\propto e^{-2\kappa r}/r^2$ contributes. The decay rate follows from the complex root of $D$, $2\kappa^2=|z|-\re z$, and $\int j_l^2(k_0r)e^{-2\kappa r}\dd r\propto l^{-3/2}e^{-\eta l}$ with $\cosh\eta=1+2\kappa^2/k_0^2$. The tail attracts phase waves with strength $Ak_0^4(1+\Lambda)-b$ and amplitude waves with $Ak_0^4(5+\Lambda)-3b$, $\Lambda=(1+A)h$. Both are positive under the condition for confinement.
+
+The ratio does not depend on $b$, on the shape of $U$ or on the time law. The number of series does: two for second order, one for first order. Table~\ref{tab} and Fig.~\ref{fig:rec} compare \eqref{eta} with the exact condition.
+
+\begin{table}[b]
+\centering
+\begin{tabular}{lccc}
+\toprule
+Case & predicted & found & rule frozen before the run\\
+\midrule
+lump, norm 200 & 2.4119 & 2.411 & no\\
+lump, norm 300 & 2.9163 & 2.916 & no\\
+lump, norm 800 & 2.1988 & 2.197 & no\\
+norm 300, three other time laws & 2.9163 & 2.915 & yes\\
+completion, $\varepsilon=0.05$ (general kernel) & 3.1390 & 3.138 & yes\\
+completion, $\varepsilon=0.02$ (general kernel) & 3.0111 & 3.010 & yes\\
+\bottomrule
+\end{tabular}
+\caption{Limit of $e^{2\eta}$ from levels up to $l=28$, phase waves. For rings a first frozen formula failed. A corrected formula agrees within $1.4\%$ for one and two turns, in a run that was not blind, and is not settled for nine turns.}\label{tab}
+\end{table}
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{figures/fig5_recurrence.pdf}
+\caption{Left: ratio of neighbouring out-of-plane vibrations of a thin ring. Centre: ratio of neighbouring distances to the threshold for three lumps, with the factor $l^{-3}$ removed, and the prediction \eqref{eta} (dashed). Right: the same series for rings of one, two and nine turns.}\label{fig:rec}
+\end{figure}
+
+\section{What reaches a detector}
+\paragraph{Scale.} Rescaling length, time and action changes all dimensional coefficients and no dimensionless result. After $\hbar$ and $c$ are fixed, one length remains free.
+
+\paragraph{Winding.} At fixed couplings a resting ring of $n$ turns has one energy. In the example every $n$ tested from 9 to 28 rests, none below 9 does, and none is preferred. Rings are metastable. A path over the barrier has a height of $0.5\%$ to $5\%$ of the rest energy for 9 to 20 turns, an upper bound.
+
+\paragraph{Selection rules.} If $\psi$ carries electric charge, the conserved current is
+\begin{equation}
+J=-2e\,\im\big[P^*\nabla\psi-\psi\nabla P^*+2\psi^*\nabla\psi\big],\qquad P=c(\rho)\Lap\psi .
+\end{equation}
+The turning band of a neutral ring is $0^{++},1^{+-},2^{++},3^{+-}$. One quantum of a bending mode $l\ge2$ has $J\ge2$ and is not produced by one photon. The pair of out-of-plane modes with frequency ratio $\sqrt6$ contains $2^{-+}$ and $3^{++}$, which two photons can produce.
+
+\paragraph{No recurrence in mass.} For $\omega_l^2\propto l^2(l^2-1)$ the function $\sum_l\omega_l^{-s}$ has only real poles, so the smooth level density has no part periodic in $\ln\omega$. The series \eqref{eta} is periodic in the logarithm of the distance to the threshold. For nine turns two of its levels can be separated only with a resolution of $10^{-4}$ of the excitation energy.
+
+\paragraph{Published masses.} The turning band requires $(m_{2^{++}}-m_{0^{++}})/(m_{1^{+-}}-m_{0^{++}})=3$. Charmonium gives $1.28$, bottomonium $1.32$ (1P and 2P)~\cite{PDG}, and glueballs in lattice gauge theory $0.56$~\cite{AT}. None is such a band.
+
+\section{Statistical requirements}
+For a wave of relative size $a$ in $\ln m$ and a background family that can imitate a part $R^2$ of it, the expected gain in $\chi^2$ is $2+Na^2(1-R^2)/2$. Five standard deviations, one-sided $p=2.867\times10^{-7}$, need a gain of $30.1$ at a fixed frequency and $37.1$ after a scan over $2\le k\le20$. A wave of $1\%$ then needs $9\times10^5$ events between 2 and 120~GeV. If the background shape is wrong by $1\%$, $71\%$ of simulated samples of $10^6$ events without a wave show a false effect of this size. Control of the background, not the number of events, is the limit.
+
+\section{Conclusion}
+The functional confines waves, selects shapes and fixes ratios. It does not fix the time law at finite density, a length, or a coupling, and its vacuum is incompatible with Lorentz invariance. The recurrence it does contain lies just below threshold. A test at colliders needs an identified family of states, preferably in two-photon channels, and at least one external scale. No significance is claimed.
+
+\paragraph{Reproducibility.} Code, frozen predictions, all failed tests, and Lean proofs of the algebra are in the directory \texttt{first\_principles/relativistic\_completion} of \url{https://github.com/rickyjreyes/LHC}. The analytical proofs have not been reviewed independently.
+
+\begin{thebibliography}{9}
+\bibitem{HS} C.~Hainzl and R.~Seiringer, arXiv:0808.3737.
+\bibitem{AN} L.~Alberte and A.~Nicolis, arXiv:2001.06024.
+\bibitem{AT} A.~Athenodorou and M.~Teper, arXiv:2007.06422.
+\bibitem{PDG} Particle Data Group, \textit{Review of Particle Physics}, 2026 edition, database release pdg~2026.0.
+\end{thebibliography}
+\end{document}
