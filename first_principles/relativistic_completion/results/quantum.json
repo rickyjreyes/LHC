@@ -1,0 +1,216 @@
+{
+ "grid_check": [
+  4.432557604889171e-15,
+  0.0
+ ],
+ "table": [
+  {
+   "state": "ring, no quantum",
+   "JPC": [
+    "0++",
+    "1+-",
+    "2++",
+    "3+-",
+    "4++"
+   ],
+   "note": "thin and thick",
+   "single_photon": [],
+   "two_photon": [
+    "0++",
+    "2++",
+    "4++"
+   ]
+  },
+  {
+   "state": "phase wave, l = 0, odd in z",
+   "JPC": [
+    "0-+",
+    "1--",
+    "2-+",
+    "3--",
+    "4-+"
+   ],
+   "note": "charge moves along the axis",
+   "single_photon": [
+    "1--"
+   ],
+   "two_photon": [
+    "0-+",
+    "2-+",
+    "4-+"
+   ]
+  },
+  {
+   "state": "amplitude wave, l = 0, even in z",
+   "JPC": [
+    "0++",
+    "1+-",
+    "2++",
+    "3+-",
+    "4++"
+   ],
+   "note": "breathing",
+   "single_photon": [],
+   "two_photon": [
+    "0++",
+    "2++",
+    "4++"
+   ]
+  },
+  {
+   "state": "wave along the ring, l = 1",
+   "JPC": [
+    "1--",
+    "1-+",
+    "2-+",
+    "2--",
+    "3--",
+    "3-+",
+    "4-+",
+    "4--"
+   ],
+   "note": "charge moves across the ring",
+   "single_photon": [
+    "1--"
+   ],
+   "two_photon": [
+    "2-+",
+    "4-+"
+   ]
+  },
+  {
+   "state": "bending in the plane, l = 2",
+   "JPC": [
+    "2++",
+    "2+-",
+    "3+-",
+    "3++",
+    "4++",
+    "4+-"
+   ],
+   "note": "",
+   "single_photon": [],
+   "two_photon": [
+    "2++",
+    "3++",
+    "4++"
+   ]
+  },
+  {
+   "state": "bending in the plane, l = 3",
+   "JPC": [
+    "3--",
+    "3-+",
+    "4-+",
+    "4--"
+   ],
+   "note": "",
+   "single_photon": [],
+   "two_photon": [
+    "4-+"
+   ]
+  },
+  {
+   "state": "bending out of the plane, l = 2",
+   "JPC": [
+    "2-+",
+    "2--",
+    "3--",
+    "3-+",
+    "4-+",
+    "4--"
+   ],
+   "note": "first of the sqrt 6 pair",
+   "single_photon": [],
+   "two_photon": [
+    "2-+",
+    "4-+"
+   ]
+  },
+  {
+   "state": "bending out of the plane, l = 3",
+   "JPC": [
+    "3+-",
+    "3++",
+    "4++",
+    "4+-"
+   ],
+   "note": "second of the sqrt 6 pair",
+   "single_photon": [],
+   "two_photon": [
+    "3++",
+    "4++"
+   ]
+  },
+  {
+   "state": "out of plane l = 2 and l = 3 together",
+   "JPC": [
+    "1-+",
+    "1--",
+    "2-+",
+    "2--",
+    "3-+",
+    "3--",
+    "4-+",
+    "4--"
+   ],
+   "note": "energy w2 + w3",
+   "single_photon": [
+    "1--"
+   ],
+   "two_photon": [
+    "2-+",
+    "4-+"
+   ]
+  },
+  {
+   "state": "in plane l = 2 and out of plane l = 2 together",
+   "JPC": [
+    "0-+",
+    "0--",
+    "1-+",
+    "1--",
+    "2-+",
+    "2--",
+    "3-+",
+    "3--",
+    "4-+",
+    "4--"
+   ],
+   "note": "",
+   "single_photon": [
+    "1--"
+   ],
+   "two_photon": [
+    "0-+",
+    "2-+",
+    "4-+"
+   ]
+  }
+ ],
+ "ladder": {
+  "single": [
+   1.0,
+   2.4494897427831783,
+   4.47213595499958,
+   7.0710678118654755,
+   10.2469507659596,
+   14.0
+  ],
+  "pair": [
+   1.0,
+   2.0065650904641132,
+   3.3463510917854085,
+   5.020458058777193,
+   7.029141285805433
+  ],
+  "pair_spacing": 1.3310475537190931,
+  "rotor": [
+   0.0,
+   1.0,
+   3.0,
+   6.0,
+   10.0
+  ]
+ }
+}

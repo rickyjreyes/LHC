@@ -2,7 +2,7 @@
 
 Do k = 3.5129 and the slope 1.2283 follow from density-weighted geometric rest energy, without fitting them? **Not with a circular loop and winding as angular momentum**, the two hypotheses tested here. Start with [REPORT.md](REPORT.md).
 
-The second study drops both hypotheses and works from the full manuscript: [collective_geometry](collective_geometry/README.md). The third derives the confinement dynamics from the theory's energy functional, then the vibrations of the confined rings and what they supply to the scale–winding equation: [confinement_dynamics](confinement_dynamics/README.md).
+The second study drops both hypotheses and works from the full manuscript: [collective_geometry](collective_geometry/README.md). The third derives the confinement dynamics from the theory's energy functional, then the vibrations of the confined rings and what they supply to the scale–winding equation: [confinement_dynamics](confinement_dynamics/README.md). The fourth asks for the law of motion, relativity, particle couplings and a collider signal: [relativistic_completion](relativistic_completion/README.md).
 
 | File | Content |
 |---|---|
