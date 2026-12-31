@@ -11,6 +11,11 @@ theorem conjugation_second_order (Z η : α) (h : ∀ s : α, Z * (s * s) - η *
   have := h 1
   grind
 
+/-- The same excludes a mixed term `X s r`, where `r` is the change of the density. -/
+theorem conjugation_no_mixing (X r : α) (h : ∀ s : α, X * (s * r) = X * (-s * r)) : X * r = 0 := by
+  have := h 1
+  grind
+
 /-! ## Sections 3 and 4: boosts -/
 
 /-- Static stiffness of weak waves, `c = 1+A`, `q = k²`. -/
@@ -64,6 +69,9 @@ theorem completion_forms (a g w : α) : -(2 * (g * g)) + (2 + a) * ((w - g) * (w
 /-- The weights `1−t` and `t`, `t (1+2a) = 1`, cancel the leftover gradient term `w²`. -/
 theorem completion_weights (a t w : α) (ha : a ≠ 0) (h : t * (1 + 2 * a) = 1) : (1 - t) * (-(w * w) / a) + t * (2 * (w * w)) = 0 := by grind
 
+/-- What remains is one product, so the energy is bounded by `(1+t)² ρ/c`. -/
+theorem completion_sum (a g t w : α) (ha : a ≠ 0) (h : t * (1 + 2 * a) = 1) : (1 - t) * (-(2 * (w * g)) - w * w / a) + t * (2 * (w * w) - 4 * (w * g)) = -(2 * (1 + t) * (w * g)) := by grind
+
 /-- Kernel after the second field is eliminated, cleared of its denominator. -/
 theorem completion_kernel (a c q : α) : (a * q) * (2 + a + c * q) - (2 + a) * (2 + a) * q = -(2 * (2 + a) * q) + a * c * (q * q) := by grind
 
@@ -108,6 +116,7 @@ theorem two_families (g : α) : (9 + g) - (4 + g) = 5 := by grind
 end WCT.Relativistic
 open WCT.Relativistic
 #print axioms conjugation_second_order
+#print axioms conjugation_no_mixing
 #print axioms inertia_is_slope
 #print axioms inertia_negative
 #print axioms pole_falls
@@ -115,6 +124,7 @@ open WCT.Relativistic
 #print axioms inertia_equals_energy
 #print axioms completion_forms
 #print axioms completion_weights
+#print axioms completion_sum
 #print axioms completion_kernel
 #print axioms spacing
 #print axioms spacing_input

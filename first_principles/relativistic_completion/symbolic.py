@@ -38,7 +38,9 @@ check("completion, form 1", zero(-2 * g ** 2 + (2 + a) * (W - g) ** 2 - (a * (W 
 X = sy.Symbol("X", real=True)
 check("completion, form 2 with g = W + X", zero(-2 * (W + X) ** 2 + (2 + a) * X ** 2 - (-2 * W * (W + X) - 2 * X * W + a * X ** 2)))
 T = 1 / (1 + 2 * a)
-check("weights: (1-t)/alpha = 2t and (1-t) + 4t = 1 + 3/(1+2 alpha)", zero((1 - T) / a - 2 * T) and zero(1 + 3 * T - 1 - 3 / (1 + 2 * a)))
+check("energy bound: (1-t) [-2 w g - w^2/alpha] + t [2 w^2 - 4 w g] = -2 (1+t) w g for t = 1/(1+2 alpha)", zero((1 - T) * (-2 * W * g - W ** 2 / a) + T * (2 * W ** 2 - 4 * W * g) + 2 * (1 + T) * W * g))
+z_ = (1 - sy.sqrt(1 - 2 * e)) / e                            # exact infimum for constant density: 2 (z-1)/eps, to be compared with (1+t)^2
+check("that bound is never below the exact one and within 0.2% of it at eps = 0.05", all(0 <= ((1 + T) ** 2).subs(a, 1 / sy.Rational(v) - 2) - (2 * (z_ - 1) / e).subs(e, sy.Rational(v)) < lim for v, lim in (("1/20", .002), ("1/50", .0003), ("1/5", .04))))
 E2 = 1 / (2 + a)
 De = -2 * q + (1 + A) * q ** 2 / (1 + E2 * (1 + A) * q)
 wmin = sy.solve(sy.diff(-2 * g ** 2 + (2 + a) * (W - g) ** 2 + (1 + A) * q * W ** 2, W), W)[0]
@@ -47,6 +49,19 @@ check("completed kernel: below F for every q, tends to F, grows like alpha q", z
 lam = sy.Symbol("lambda", positive=True)
 rs = sy.sqrt(2 * lam * A / b) - 1 - A
 check("vacuum bound: max of lambda/c - b rho/2 is lambda - sqrt(2 lambda A b) + b(1+A)/2", zero(sy.diff(lam / c - b * r / 2, r).subs(r, rs)) and zero((lam / c - b * r / 2).subs(r, rs) - (lam - sy.sqrt(2 * lam * A * b) + b * (1 + A) / 2)))
+
+# Section 8: the gauge current of the quartic energy conserves charge (one direction, general density-dependent c)
+X_, T_ = sy.symbols("x t", real=True)
+p1, p2 = sy.Function("p1", real=True)(X_, T_), sy.Function("p2", real=True)(X_, T_)
+cc = sy.Function("c")(p1 ** 2 + p2 ** 2)
+Lp = [sy.diff(p, X_, 2) for p in (p1, p2)]
+P_ = [cc * l for l in Lp]
+imag = lambda u_, v_: u_[0] * v_[1] - u_[1] * v_[0]          # Im(conj(u) v)
+dx = lambda u_: [sy.diff(p, X_) for p in u_]
+psi = [p1, p2]
+rhs = [-(sy.diff(P_[i], X_, 2) + 2 * Lp[i]) - sy.Function("m")(X_, T_) * psi[i] for i in (0, 1)]          # psi_tt; every other term is a real factor times psi
+J = imag(P_, dx(psi)) + imag(psi, dx(P_)) + 2 * imag(psi, dx(psi))
+check("d_t Im(psi* psi_t) + div J = 0 with J = Im[P* grad psi - psi grad P* + 2 psi* grad psi], P = c(rho) Lap psi", zero(sy.expand(imag(psi, rhs) + sy.diff(J, X_))))
 
 # Section 6
 z = (1 + sy.I * s) / (1 + A)
